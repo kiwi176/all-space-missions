@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:42:01Z",
+  "generated_at": "2026-12-29T07:46:45Z",
   "sources": [
     "Launch Library 2"
   ],
@@ -14,7 +14,7 @@
       "mission_type": "Earth Science",
       "kind": "Scientific / historical",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
       "image": ""
     },
     {
@@ -391,7 +391,7 @@
       "mission_type": "Government/Top Secret",
       "kind": "Scientific / historical",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/b0d27def-0a88-44c3-a947-1fd5b8503e2c/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/b0d27def-0a88-44c3-a947-1fd5b8503e2c/?format=api",
       "image": ""
     },
     {
@@ -482,7 +482,7 @@
       "mission_type": "Government/Top Secret",
       "kind": "Scientific / historical",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/460d9db7-eaf6-4cd9-b095-cff433534c09/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/460d9db7-eaf6-4cd9-b095-cff433534c09/?format=api",
       "image": ""
     },
     {
@@ -664,7 +664,7 @@
       "mission_type": "Navigation",
       "kind": "Scientific / historical",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/c476fea7-7814-4adb-91d1-98918bc2cc57/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/c476fea7-7814-4adb-91d1-98918bc2cc57/",
       "image": ""
     },
     {
@@ -690,7 +690,7 @@
       "mission_type": "Earth Science",
       "kind": "Scientific / historical",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/e91d1da2-819b-4523-95bf-39ac7daa871d/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/e91d1da2-819b-4523-95bf-39ac7daa871d/",
       "image": ""
     },
     {
@@ -703,7 +703,7 @@
       "mission_type": "Government/Top Secret",
       "kind": "Scientific / historical",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/711de6bc-f755-475b-a12f-ec5240da3a11/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/711de6bc-f755-475b-a12f-ec5240da3a11/",
       "image": ""
     },
     {
@@ -716,7 +716,7 @@
       "mission_type": "Communications",
       "kind": "Scientific / historical",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/f3f201cd-0ff9-4ff7-9aaa-1d22c399c75a/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/f3f201cd-0ff9-4ff7-9aaa-1d22c399c75a/",
       "image": ""
     },
     {
@@ -729,7 +729,7 @@
       "mission_type": "Earth Science",
       "kind": "Scientific / historical",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/426bd2a5-02dd-4fbd-9f4d-2b8439c3a1ff/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/426bd2a5-02dd-4fbd-9f4d-2b8439c3a1ff/",
       "image": ""
     },
     {
@@ -755,7 +755,7 @@
       "mission_type": "Navigation",
       "kind": "Scientific / historical",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/20d5676e-111b-40e3-8923-b218c3665ca2/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/20d5676e-111b-40e3-8923-b218c3665ca2/",
       "image": ""
     },
     {
@@ -781,7 +781,7 @@
       "mission_type": "Communications",
       "kind": "Scientific / historical",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/6b95bcc8-1f88-4539-84fe-f63630138766/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/6b95bcc8-1f88-4539-84fe-f63630138766/",
       "image": ""
     },
     {
@@ -807,7 +807,7 @@
       "mission_type": "Government/Top Secret",
       "kind": "Scientific / historical",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/3621085f-deae-4f89-bd54-c0f96ee44421/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/3621085f-deae-4f89-bd54-c0f96ee44421/",
       "image": ""
     },
     {
@@ -820,7 +820,7 @@
       "mission_type": "Government/Top Secret",
       "kind": "Scientific / historical",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/9648124f-8568-46d2-86d7-4b4d6f12187f/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/9648124f-8568-46d2-86d7-4b4d6f12187f/",
       "image": ""
     },
     {
@@ -833,7 +833,7 @@
       "mission_type": "Earth Science",
       "kind": "Scientific / historical",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/7766f3bb-674c-4c71-b986-963bd633fcfe/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/7766f3bb-674c-4c71-b986-963bd633fcfe/",
       "image": ""
     },
     {
@@ -846,7 +846,7 @@
       "mission_type": "Earth Science",
       "kind": "Scientific / historical",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/c6f8b6b0-6bae-460a-99bb-c12a3d29effd/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/c6f8b6b0-6bae-460a-99bb-c12a3d29effd/",
       "image": ""
     },
     {
@@ -872,7 +872,7 @@
       "mission_type": "Planetary Science",
       "kind": "Scientific / historical",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/69ebbcd2-b257-4070-9ef9-21e7d1f8a883/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/69ebbcd2-b257-4070-9ef9-21e7d1f8a883/",
       "image": ""
     },
     {
@@ -898,7 +898,7 @@
       "mission_type": "Technology",
       "kind": "Scientific / historical",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/dfcabb3c-078b-4f5b-a47c-0161f248cee9/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/dfcabb3c-078b-4f5b-a47c-0161f248cee9/",
       "image": ""
     },
     {
@@ -1119,7 +1119,7 @@
       "mission_type": "Earth Science",
       "kind": "Scientific / historical",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a527b585-f01f-4ecc-9230-711dcef72ef1/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a527b585-f01f-4ecc-9230-711dcef72ef1/",
       "image": ""
     },
     {
@@ -1145,7 +1145,7 @@
       "mission_type": "Navigation",
       "kind": "Scientific / historical",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/ab3c1e6c-03fe-48a7-b6ce-30c79569bdfb/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/ab3c1e6c-03fe-48a7-b6ce-30c79569bdfb/",
       "image": ""
     },
     {
@@ -1158,7 +1158,7 @@
       "mission_type": "Earth Science",
       "kind": "Scientific / historical",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/71aa4d56-0ce9-4c7d-a808-cc22f2ac5a84/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/71aa4d56-0ce9-4c7d-a808-cc22f2ac5a84/",
       "image": ""
     },
     {
@@ -1184,7 +1184,7 @@
       "mission_type": "Communications",
       "kind": "Scientific / historical",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/898f7df0-b6ce-4a5c-80b4-67e81842124e/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/898f7df0-b6ce-4a5c-80b4-67e81842124e/",
       "image": ""
     },
     {
@@ -1223,7 +1223,7 @@
       "mission_type": "Communications",
       "kind": "Scientific / historical",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/de446468-057f-4c9d-a6a1-af99c93b541e/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/de446468-057f-4c9d-a6a1-af99c93b541e/",
       "image": ""
     },
     {
@@ -1236,7 +1236,7 @@
       "mission_type": "Earth Science",
       "kind": "Scientific / historical",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/8effc13a-c658-4d2e-9f15-8dba4d7fe2dd/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/8effc13a-c658-4d2e-9f15-8dba4d7fe2dd/",
       "image": ""
     },
     {
@@ -1262,7 +1262,7 @@
       "mission_type": "Earth Science",
       "kind": "Scientific / historical",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/b81156da-c0b8-46c8-aebd-8af8d2be83cd/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/b81156da-c0b8-46c8-aebd-8af8d2be83cd/",
       "image": ""
     },
     {
@@ -1288,7 +1288,7 @@
       "mission_type": "Government/Top Secret",
       "kind": "Scientific / historical",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/95eb9265-bdbe-43ad-b08c-6be7eb4e58f4/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/95eb9265-bdbe-43ad-b08c-6be7eb4e58f4/",
       "image": ""
     },
     {
