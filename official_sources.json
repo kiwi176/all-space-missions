@@ -1,0 +1,78 @@
+{
+  "Psyche": {
+    "agency": "NASA",
+    "url": "https://science.nasa.gov/mission/psyche/"
+  },
+  "Europa Clipper": {
+    "agency": "NASA",
+    "url": "https://science.nasa.gov/mission/europa-clipper/"
+  },
+  "James Webb Space Telescope": {
+    "agency": "NASA / ESA / CSA",
+    "url": "https://science.nasa.gov/mission/webb/"
+  },
+  "Hubble Space Telescope": {
+    "agency": "NASA / ESA",
+    "url": "https://science.nasa.gov/mission/hubble/"
+  },
+  "Parker Solar Probe": {
+    "agency": "NASA",
+    "url": "https://science.nasa.gov/mission/parker-solar-probe/"
+  },
+  "Lucy": {
+    "agency": "NASA",
+    "url": "https://science.nasa.gov/mission/lucy/"
+  },
+  "DART": {
+    "agency": "NASA",
+    "url": "https://science.nasa.gov/mission/dart/"
+  },
+  "Dragonfly": {
+    "agency": "NASA",
+    "url": "https://science.nasa.gov/mission/dragonfly/"
+  },
+  "Solar Orbiter": {
+    "agency": "ESA / NASA",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Solar_Orbiter"
+  },
+  "JUICE": {
+    "agency": "ESA",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Juice"
+  },
+  "BepiColombo": {
+    "agency": "ESA / JAXA",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo"
+  },
+  "Gaia": {
+    "agency": "ESA",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Gaia"
+  },
+  "Euclid": {
+    "agency": "ESA",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Euclid"
+  },
+  "Chandrayaan-3": {
+    "agency": "ISRO",
+    "url": "https://www.isro.gov.in/Chandrayaan3_Details.html"
+  },
+  "Aditya-L1": {
+    "agency": "ISRO",
+    "url": "https://www.isro.gov.in/Aditya_L1.html"
+  },
+  "Hayabusa2": {
+    "agency": "JAXA",
+    "url": "https://www.hayabusa2.jaxa.jp/en/"
+  },
+  "Akatsuki": {
+    "agency": "JAXA",
+    "url": "https://www.jaxa.jp/projects/sat/planet_c/index_e.html"
+  },
+  "BepiColombo": {
+    "agency": "ESA / JAXA",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo"
+  },
+  "JUICE": {
+    "agency": "ESA",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Juice"
+  }
+}
