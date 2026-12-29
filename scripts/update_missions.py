@@ -32,13 +32,12 @@ def download(url: str) -> bytes:
         },
     )
 
-    for attempt in range(6):
+    for attempt in range(3):
         try:
             with urlopen(request, timeout=60) as response:
                 return response.read()
 
         except HTTPError as error:
-            # Retry temporary rate-limit and server errors.
             if error.code not in {429, 500, 502, 503, 504}:
                 raise
 
@@ -47,93 +46,89 @@ def download(url: str) -> bytes:
             try:
                 wait_seconds = int(retry_after)
             except (TypeError, ValueError):
-                wait_seconds = min(120, 10 * (attempt + 1))
+                wait_seconds = 10 * (attempt + 1)
+
+            # Never wait longer than 60 seconds.
+            wait_seconds = min(wait_seconds, 60)
 
             print(
-                f"Request returned HTTP {error.code}. "
-                f"Waiting {wait_seconds} seconds before retrying..."
+                f"HTTP {error.code} from {url}. "
+                f"Retrying in {wait_seconds} seconds..."
             )
 
             time.sleep(wait_seconds)
 
     raise RuntimeError(
-        f"Could not download {url} after several attempts"
+        f"Could not download {url} after three attempts."
     )
 
 
 def download_json(url: str) -> dict:
-    content = download(url)
-    return json.loads(content.decode("utf-8"))
+    return json.loads(download(url).decode("utf-8"))
 
 
 def get_launches() -> list[dict]:
+    print("Downloading the newest Launch Library records...")
+
+    data = download_json(LAUNCH_LIBRARY_URL)
     missions = []
-    url = LAUNCH_LIBRARY_URL
 
-    for page_number in range(1, 201):
-        if not url:
-            break
+    for launch in data.get("results", []):
+        launch_id = launch.get("id")
+        launch_name = launch.get("name")
+        network_time = launch.get("net")
 
-        print(f"Downloading Launch Library page {page_number}...")
+        if not launch_id or not launch_name or not network_time:
+            continue
 
-        data = download_json(url)
-
-        for launch in data.get("results", []):
-            launch_id = launch.get("id")
-            launch_name = launch.get("name")
-            network_time = launch.get("net")
-
-            if not launch_id or not launch_name or not network_time:
-                continue
-
-            try:
-                launch_date = datetime.fromisoformat(
-                    network_time.replace("Z", "+00:00")
-                )
-            except ValueError:
-                continue
-
-            # Do not include future planned launches.
-            if launch_date > datetime.now(timezone.utc):
-                continue
-
-            status = (launch.get("status") or {}).get("name", "")
-
-            # Keep completed launches only.
-            if status not in {
-                "Success",
-                "Failure",
-                "Partial Failure",
-            }:
-                continue
-
-            mission = launch.get("mission") or {}
-            pad = launch.get("pad") or {}
-            country = pad.get("country") or {}
-            provider = launch.get("launch_service_provider") or {}
-            image = launch.get("image") or {}
-
-            missions.append(
-                {
-                    "id": f"ll:{launch_id}",
-                    "name": mission.get("name") or launch_name,
-                    "date": network_time[:10],
-                    "country": country.get("name", ""),
-                    "agency": provider.get("name", ""),
-                    "description": mission.get("description")
-                    or launch_name,
-                    "kind": "Launch record",
-                    "source": "Launch Library 2",
-                    "url": launch.get("url", ""),
-                    "image": image.get("thumbnail_url", "")
-                    or image.get("image_url", ""),
-                }
+        try:
+            launch_date = datetime.fromisoformat(
+                network_time.replace("Z", "+00:00")
             )
+        except ValueError:
+            continue
 
-        url = data.get("next")
+        # Exclude future planned launches.
+        if launch_date > datetime.now(timezone.utc):
+            continue
 
-        # Avoid making requests too quickly.
-      
+        status = (launch.get("status") or {}).get("name", "")
+
+        # Keep completed launches only.
+        if status not in {
+            "Success",
+            "Failure",
+            "Partial Failure",
+        }:
+            continue
+
+        mission = launch.get("mission") or {}
+        pad = launch.get("pad") or {}
+        country = pad.get("country") or {}
+        provider = launch.get("launch_service_provider") or {}
+        image = launch.get("image") or {}
+
+        missions.append(
+            {
+                "id": f"ll:{launch_id}",
+                "name": mission.get("name") or launch_name,
+                "date": network_time[:10],
+                "country": country.get("name", ""),
+                "agency": provider.get("name", ""),
+                "description": (
+                    mission.get("description") or launch_name
+                ),
+                "kind": "Launch record",
+                "source": "Launch Library 2",
+                "url": launch.get("url", ""),
+                "image": (
+                    image.get("thumbnail_url", "")
+                    or image.get("image_url", "")
+                ),
+            }
+        )
+
+    print(f"Found {len(missions):,} completed launches.")
     return missions
 
 
@@ -146,7 +141,6 @@ def get_gcat_payloads() -> list[dict]:
     )
 
     lines = raw.splitlines()
-
     header_line = None
 
     for line in lines:
@@ -157,7 +151,7 @@ def get_gcat_payloads() -> list[dict]:
             break
 
     if not header_line:
-        raise RuntimeError("Could not find the GCAT header")
+        raise RuntimeError("Could not find the GCAT header.")
 
     data_lines = [
         line
@@ -186,13 +180,14 @@ def get_gcat_payloads() -> list[dict]:
             {
                 "id": f"gcat:{jcat}",
                 "name": (
-                    row.get("Name")
-                    or jcat
+                    row.get("Name") or jcat
                 ).strip(),
                 "date": (row.get("LDate") or "").strip(),
                 "country": (row.get("State") or "").strip(),
                 "agency": (row.get("Owner") or "").strip(),
-                "description": (row.get("PL Name") or "").strip(),
+                "description": (
+                    row.get("PL Name") or ""
+                ).strip(),
                 "kind": "Spacecraft / payload",
                 "source": "GCAT · Jonathan McDowell",
                 "url": (
@@ -202,6 +197,7 @@ def get_gcat_payloads() -> list[dict]:
             }
         )
 
+    print(f"Found {len(payloads):,} GCAT payloads.")
     return payloads
 
 
@@ -221,10 +217,7 @@ def main() -> None:
     print("Starting mission data update...")
 
     launches = get_launches()
-    print(f"Downloaded {len(launches):,} completed launches.")
-
     payloads = get_gcat_payloads()
-    print(f"Downloaded {len(payloads):,} spacecraft and payload records.")
 
     missions = remove_duplicates(launches + payloads)
 
