@@ -1,7 +1,6 @@
 from __future__ import annotations
 
 import csv
-import io
 import json
 import time
 from datetime import datetime, timezone
@@ -130,6 +129,47 @@ def get_launches() -> list[dict]:
         provider = launch.get("launch_service_provider") or {}
         image = launch.get("image") or {}
 
+        rocket = launch.get("rocket") or {}
+        rocket_config = rocket.get("configuration") or {}
+        orbit = mission.get("orbit") or {}
+
+        mission_description = (
+            mission.get("description") or ""
+        ).strip()
+
+        # Create a useful fallback when Launch Library has no description.
+        if not mission_description:
+            provider_name = (
+                provider.get("name")
+                or "the launch provider"
+            )
+
+            rocket_name = (
+                rocket_config.get("name")
+                or "a launch vehicle"
+            )
+
+            mission_description = (
+                f"{launch_name} was launched by "
+                f"{provider_name} using {rocket_name} "
+                f"on {network_time[:10]}."
+            )
+
+            mission_type = mission.get("type")
+            orbit_name = orbit.get("name")
+
+            if mission_type:
+                mission_description += (
+                    f" It was classified as a "
+                    f"{mission_type} mission."
+                )
+
+            if orbit_name:
+                mission_description += (
+                    f" The destination orbit was "
+                    f"{orbit_name}."
+                )
+
         missions.append(
             {
                 "id": f"ll:{launch_id}",
@@ -137,10 +177,7 @@ def get_launches() -> list[dict]:
                 "date": network_time[:10],
                 "country": country.get("name", ""),
                 "agency": provider.get("name", ""),
-                "description": (
-                    mission.get("description")
-                    or launch_name
-                ),
+                "description": mission_description,
                 "kind": "Launch record",
                 "source": "Launch Library 2",
                 "url": launch.get("url", ""),
@@ -244,8 +281,10 @@ def remove_duplicates(records: list[dict]) -> list[dict]:
     unique = {}
 
     for record in records:
-        if record.get("id"):
-            unique[record["id"]] = record
+        record_id = record.get("id")
+
+        if record_id:
+            unique[record_id] = record
 
     return list(unique.values())
 
@@ -298,7 +337,8 @@ def main() -> None:
     )
 
     print(
-        f"Wrote {len(missions):,} records to {OUTPUT_FILE}"
+        f"Wrote {len(missions):,} records to "
+        f"{OUTPUT_FILE}"
     )
 
 
