@@ -133,9 +133,7 @@ def get_launches() -> list[dict]:
         url = data.get("next")
 
         # Avoid making requests too quickly.
-        if url:
-            time.sleep(2)
-
+      
     return missions
 
 
