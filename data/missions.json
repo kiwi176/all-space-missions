@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:13:31Z",
+  "generated_at": "2026-12-29T08:43:00Z",
   "sources": [
     "Launch Library 2",
     "Official agency mission pages"
@@ -16,7 +16,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
       "image": "",
       "status": "official_description_pending"
     },
@@ -421,7 +421,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/e2523821-9760-4cb4-ad1f-7ce2e30419bd/?format=api",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/e2523821-9760-4cb4-ad1f-7ce2e30419bd/",
       "image": "",
       "status": "official_description_pending"
     },
@@ -436,7 +436,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/8b46d360-6b3b-423f-9036-d5568e485624/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/8b46d360-6b3b-423f-9036-d5568e485624/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -481,7 +481,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/13270554-4bdb-42ae-916f-1bb54492204f/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/13270554-4bdb-42ae-916f-1bb54492204f/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -496,7 +496,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a6421db3-7c8a-4cf7-a659-cec195140f7f/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a6421db3-7c8a-4cf7-a659-cec195140f7f/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -511,7 +511,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/2093e4fc-ac8c-4296-a1b5-deececee6a72/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/2093e4fc-ac8c-4296-a1b5-deececee6a72/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -526,7 +526,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/b00f0e9a-48d6-4f26-9cb5-7d19169ff7c4/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/b00f0e9a-48d6-4f26-9cb5-7d19169ff7c4/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -571,7 +571,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/7bdc412b-c965-4517-a131-f57a01189803/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/7bdc412b-c965-4517-a131-f57a01189803/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -631,7 +631,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a2975167-7c6f-4403-99e1-b40df17c8140/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a2975167-7c6f-4403-99e1-b40df17c8140/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -646,7 +646,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/e0a11eb1-0bda-4872-b36b-140247fd5c60/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/e0a11eb1-0bda-4872-b36b-140247fd5c60/?format=api",
       "image": "",
       "status": "official_description_pending"
     },
@@ -676,7 +676,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/db3500ac-965b-4ad8-b417-cb8d8d005586/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/db3500ac-965b-4ad8-b417-cb8d8d005586/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -691,7 +691,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/bff2fc91-eddd-4dfc-af26-ac0674cfab4d/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/bff2fc91-eddd-4dfc-af26-ac0674cfab4d/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -736,7 +736,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/d66590ab-b273-47ff-b85a-608b62851b4b/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/d66590ab-b273-47ff-b85a-608b62851b4b/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -751,7 +751,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a2423132-f965-423f-8b03-6891b775dc54/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a2423132-f965-423f-8b03-6891b775dc54/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -766,7 +766,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/c476fea7-7814-4adb-91d1-98918bc2cc57/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/c476fea7-7814-4adb-91d1-98918bc2cc57/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -796,7 +796,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/e91d1da2-819b-4523-95bf-39ac7daa871d/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/e91d1da2-819b-4523-95bf-39ac7daa871d/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -811,7 +811,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/711de6bc-f755-475b-a12f-ec5240da3a11/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/711de6bc-f755-475b-a12f-ec5240da3a11/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -826,7 +826,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/f3f201cd-0ff9-4ff7-9aaa-1d22c399c75a/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/f3f201cd-0ff9-4ff7-9aaa-1d22c399c75a/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -841,7 +841,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/426bd2a5-02dd-4fbd-9f4d-2b8439c3a1ff/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/426bd2a5-02dd-4fbd-9f4d-2b8439c3a1ff/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -856,7 +856,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/57ce0a39-d035-4f16-a418-bd6108f78199/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/57ce0a39-d035-4f16-a418-bd6108f78199/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -886,7 +886,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/e2886a96-5ce9-4f45-872f-4e25a00be837/?format=api",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/e2886a96-5ce9-4f45-872f-4e25a00be837/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -901,7 +901,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/6b95bcc8-1f88-4539-84fe-f63630138766/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/6b95bcc8-1f88-4539-84fe-f63630138766/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -916,7 +916,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/f6af629d-39b5-4f86-bc0c-f8776444a858/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/f6af629d-39b5-4f86-bc0c-f8776444a858/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -931,7 +931,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/3621085f-deae-4f89-bd54-c0f96ee44421/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/3621085f-deae-4f89-bd54-c0f96ee44421/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -946,7 +946,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/9648124f-8568-46d2-86d7-4b4d6f12187f/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/9648124f-8568-46d2-86d7-4b4d6f12187f/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -961,7 +961,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/7766f3bb-674c-4c71-b986-963bd633fcfe/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/7766f3bb-674c-4c71-b986-963bd633fcfe/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -976,7 +976,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/c6f8b6b0-6bae-460a-99bb-c12a3d29effd/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/c6f8b6b0-6bae-460a-99bb-c12a3d29effd/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -1006,7 +1006,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/69ebbcd2-b257-4070-9ef9-21e7d1f8a883/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/69ebbcd2-b257-4070-9ef9-21e7d1f8a883/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -1036,7 +1036,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/dfcabb3c-078b-4f5b-a47c-0161f248cee9/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/dfcabb3c-078b-4f5b-a47c-0161f248cee9/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -1066,7 +1066,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/97c6f5e1-299e-4652-b72d-9618ac047076/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/97c6f5e1-299e-4652-b72d-9618ac047076/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -1096,7 +1096,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a1bb0984-19d4-4b47-9bba-706d225573e2/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a1bb0984-19d4-4b47-9bba-706d225573e2/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -1111,7 +1111,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/f7478a55-a68d-4cf3-90e6-b5aa889eb141/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/f7478a55-a68d-4cf3-90e6-b5aa889eb141/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -1126,7 +1126,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/e0741415-6c63-4236-9736-24a6c04485bc/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/e0741415-6c63-4236-9736-24a6c04485bc/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -1186,7 +1186,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/7d1afb26-6f9c-429b-9ccf-29012fd1e519/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/7d1afb26-6f9c-429b-9ccf-29012fd1e519/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -1216,7 +1216,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/9e24bef7-c44b-4fdc-ba52-68545ce9457e/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/9e24bef7-c44b-4fdc-ba52-68545ce9457e/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -1231,7 +1231,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/aed67837-b567-43e0-8071-c3ccc24aa496/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/aed67837-b567-43e0-8071-c3ccc24aa496/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -1246,7 +1246,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/63063b9d-ade9-4448-8717-6f910aa81188/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/63063b9d-ade9-4448-8717-6f910aa81188/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -1261,7 +1261,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/5af31461-bce5-4cfb-a0ee-b527cf285d90/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/5af31461-bce5-4cfb-a0ee-b527cf285d90/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -1276,7 +1276,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/d1471f9d-e9d0-4146-8e97-90863e48bfc8/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/d1471f9d-e9d0-4146-8e97-90863e48bfc8/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -1291,7 +1291,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a527b585-f01f-4ecc-9230-711dcef72ef1/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a527b585-f01f-4ecc-9230-711dcef72ef1/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -1306,7 +1306,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/f4c720ce-0cfd-43e6-b8dd-00273073bc01/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/f4c720ce-0cfd-43e6-b8dd-00273073bc01/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -1321,7 +1321,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/ab3c1e6c-03fe-48a7-b6ce-30c79569bdfb/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/ab3c1e6c-03fe-48a7-b6ce-30c79569bdfb/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -1336,7 +1336,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/71aa4d56-0ce9-4c7d-a808-cc22f2ac5a84/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/71aa4d56-0ce9-4c7d-a808-cc22f2ac5a84/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -1366,7 +1366,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/898f7df0-b6ce-4a5c-80b4-67e81842124e/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/898f7df0-b6ce-4a5c-80b4-67e81842124e/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -1396,7 +1396,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/767f7827-53d8-4621-803b-f456a1e6b512/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/767f7827-53d8-4621-803b-f456a1e6b512/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -1411,7 +1411,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/de446468-057f-4c9d-a6a1-af99c93b541e/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/de446468-057f-4c9d-a6a1-af99c93b541e/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -1426,7 +1426,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/8effc13a-c658-4d2e-9f15-8dba4d7fe2dd/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/8effc13a-c658-4d2e-9f15-8dba4d7fe2dd/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -1456,7 +1456,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/b81156da-c0b8-46c8-aebd-8af8d2be83cd/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/b81156da-c0b8-46c8-aebd-8af8d2be83cd/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -1486,7 +1486,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/95eb9265-bdbe-43ad-b08c-6be7eb4e58f4/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/95eb9265-bdbe-43ad-b08c-6be7eb4e58f4/?format=json",
       "image": "",
       "status": "official_description_pending"
     },
@@ -1501,7 +1501,7 @@
       "kind": "Scientific / historical",
       "source": "Launch Library 2 (official verification pending)",
       "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/153ef8ef-b12b-43f4-a4bf-05b225c0cd37/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/153ef8ef-b12b-43f4-a4bf-05b225c0cd37/?format=json",
       "image": "",
       "status": "official_description_pending"
     }
