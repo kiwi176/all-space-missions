@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T16:09:03Z",
+  "generated_at": "2026-12-29T16:34:03Z",
   "sources": [
     "Official agency pages",
-    "Official launch-provider archives",
+    "Official provider archives",
     "Wikidata",
     "Wikipedia",
     "Launch Library 2 catalogue"
@@ -20,21 +20,6 @@
       "source": "Launch Library 2 catalogue",
       "official_url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
-      "image": "",
-      "status": "catalogue_description"
-    },
-    {
-      "id": "mission:5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-      "name": "The Fast And The Curious (BlackSky Gen-3 7)",
-      "date": "2026-12-27",
-      "country": "New Zealand",
-      "agency": "Rocket Lab",
-      "description": "Note: Payload and customer identities were not publicly announced.\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
-      "mission_type": "Earth Science",
-      "kind": "Scientific / historical",
-      "source": "Rocket Lab official mission archive",
-      "official_url": "https://rocketlabcorp.com/missions/launches/",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/",
       "image": "",
       "status": "catalogue_description"
     },
@@ -80,21 +65,6 @@
       "source": "Launch Library 2 catalogue",
       "official_url": "https://ll.thespacedevs.com/2.3.0/launches/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/",
-      "image": "",
-      "status": "catalogue_description"
-    },
-    {
-      "id": "mission:548df42c-ae26-4cc9-921a-f0042941911a",
-      "name": "Insight In Shining Armor (BlackSky Gen-3 6)",
-      "date": "2026-12-14",
-      "country": "New Zealand",
-      "agency": "Rocket Lab",
-      "description": "Note: Payload and customer identities were not publicly announced.\r\n\r\n6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
-      "mission_type": "Earth Science",
-      "kind": "Scientific / historical",
-      "source": "Rocket Lab official mission archive",
-      "official_url": "https://rocketlabcorp.com/missions/launches/",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/",
       "image": "",
       "status": "catalogue_description"
     },
@@ -199,7 +169,7 @@
       "kind": "Scientific / historical",
       "source": "SpaceX official mission archive",
       "official_url": "https://www.spacex.com/launches",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/d74afbc7-0de5-491c-be05-4e9c31f736ac/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/d74afbc7-0de5-491c-be05-4e9c31f736ac/?format=json",
       "image": "",
       "status": "catalogue_description"
     },
@@ -259,7 +229,7 @@
       "kind": "Scientific / historical",
       "source": "Rocket Lab official mission archive",
       "official_url": "https://rocketlabcorp.com/missions/launches/",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/db3500ac-965b-4ad8-b417-cb8d8d005586/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/db3500ac-965b-4ad8-b417-cb8d8d005586/?format=json",
       "image": "",
       "status": "catalogue_description"
     },
@@ -274,7 +244,7 @@
       "kind": "Scientific / historical",
       "source": "Roscosmos official mission archive",
       "official_url": "https://www.roscosmos.ru/",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/bff2fc91-eddd-4dfc-af26-ac0674cfab4d/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/bff2fc91-eddd-4dfc-af26-ac0674cfab4d/?format=json",
       "image": "",
       "status": "catalogue_description"
     },
@@ -288,8 +258,8 @@
       "mission_type": "Technology",
       "kind": "Scientific / historical",
       "source": "Launch Library 2 catalogue",
-      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/d66590ab-b273-47ff-b85a-608b62851b4b/",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/d66590ab-b273-47ff-b85a-608b62851b4b/",
+      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/d66590ab-b273-47ff-b85a-608b62851b4b/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/d66590ab-b273-47ff-b85a-608b62851b4b/?format=json",
       "image": "",
       "status": "catalogue_description"
     },
@@ -304,7 +274,7 @@
       "kind": "Scientific / historical",
       "source": "Rocket Lab official mission archive",
       "official_url": "https://rocketlabcorp.com/missions/launches/",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/426bd2a5-02dd-4fbd-9f4d-2b8439c3a1ff/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/426bd2a5-02dd-4fbd-9f4d-2b8439c3a1ff/?format=json",
       "image": "",
       "status": "catalogue_description"
     },
@@ -318,8 +288,8 @@
       "mission_type": "Navigation",
       "kind": "Scientific / historical",
       "source": "Launch Library 2 catalogue",
-      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/20d5676e-111b-40e3-8923-b218c3665ca2/",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/20d5676e-111b-40e3-8923-b218c3665ca2/",
+      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/20d5676e-111b-40e3-8923-b218c3665ca2/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/20d5676e-111b-40e3-8923-b218c3665ca2/?format=json",
       "image": "",
       "status": "catalogue_description"
     },
@@ -334,7 +304,7 @@
       "kind": "Scientific / historical",
       "source": "Rocket Lab official mission archive",
       "official_url": "https://rocketlabcorp.com/missions/launches/",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/7766f3bb-674c-4c71-b986-963bd633fcfe/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/7766f3bb-674c-4c71-b986-963bd633fcfe/?format=json",
       "image": "",
       "status": "catalogue_description"
     },
@@ -348,8 +318,8 @@
       "mission_type": "Earth Science",
       "kind": "Scientific / historical",
       "source": "Launch Library 2 catalogue",
-      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/c6f8b6b0-6bae-460a-99bb-c12a3d29effd/",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/c6f8b6b0-6bae-460a-99bb-c12a3d29effd/",
+      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/c6f8b6b0-6bae-460a-99bb-c12a3d29effd/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/c6f8b6b0-6bae-460a-99bb-c12a3d29effd/?format=json",
       "image": "",
       "status": "catalogue_description"
     },
@@ -363,8 +333,8 @@
       "mission_type": "Planetary Science",
       "kind": "Scientific / historical",
       "source": "Launch Library 2 catalogue",
-      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/69ebbcd2-b257-4070-9ef9-21e7d1f8a883/",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/69ebbcd2-b257-4070-9ef9-21e7d1f8a883/",
+      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/69ebbcd2-b257-4070-9ef9-21e7d1f8a883/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/69ebbcd2-b257-4070-9ef9-21e7d1f8a883/?format=json",
       "image": "",
       "status": "catalogue_description"
     },
@@ -388,13 +358,13 @@
       "name": "NeonSat-2 to 6",
       "date": "2026-10-07",
       "country": "South Korea",
-      "agency": "Korea Aerospace Research Institute",
+      "agency": "KARI",
       "description": "NeonSat-2 to 6 are part of the South Korean government's Earth observation micro-satellite constellation NeonSat (New-space Earth Observation Satellite). The NeonSat constellation is the first satellite system developed by the government using a mass-production approach for precise monitoring of the Korean Peninsula.\r\n\r\n10 ride-sharing small satellites from various Korean institutes and organizations will also fly on this launch:\r\n* SLEDGE\r\n* GBSAT\r\n* PERSAT02\r\n* UEL-Y-Sys\r\n* SD-1 SAT\r\n* E3_TESTER-KARI-2\r\n* DaejonSat-1\r\n* BEE-1012\r\n* JACK-007\r\n* CPSat",
       "mission_type": "Earth Science",
       "kind": "Scientific / historical",
-      "source": "Launch Library 2 catalogue",
-      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/e0741415-6c63-4236-9736-24a6c04485bc/",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/e0741415-6c63-4236-9736-24a6c04485bc/",
+      "source": "KARI official mission archive",
+      "official_url": "https://www.kari.re.kr/eng/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/e0741415-6c63-4236-9736-24a6c04485bc/?format=json",
       "image": "",
       "status": "catalogue_description"
     },
@@ -424,7 +394,7 @@
       "kind": "Scientific / historical",
       "source": "Rocket Lab official mission archive",
       "official_url": "https://rocketlabcorp.com/missions/launches/",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/9e24bef7-c44b-4fdc-ba52-68545ce9457e/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/9e24bef7-c44b-4fdc-ba52-68545ce9457e/?format=json",
       "image": "",
       "status": "catalogue_description"
     },
@@ -454,7 +424,7 @@
       "kind": "Scientific / historical",
       "source": "Rocket Lab official mission archive",
       "official_url": "https://rocketlabcorp.com/missions/launches/",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/f4c720ce-0cfd-43e6-b8dd-00273073bc01/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/f4c720ce-0cfd-43e6-b8dd-00273073bc01/?format=json",
       "image": "",
       "status": "catalogue_description"
     },
@@ -468,8 +438,8 @@
       "mission_type": "Earth Science",
       "kind": "Scientific / historical",
       "source": "Launch Library 2 catalogue",
-      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/71aa4d56-0ce9-4c7d-a808-cc22f2ac5a84/",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/71aa4d56-0ce9-4c7d-a808-cc22f2ac5a84/",
+      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/71aa4d56-0ce9-4c7d-a808-cc22f2ac5a84/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/71aa4d56-0ce9-4c7d-a808-cc22f2ac5a84/?format=json",
       "image": "",
       "status": "catalogue_description"
     },
@@ -498,8 +468,8 @@
       "mission_type": "Earth Science",
       "kind": "Scientific / historical",
       "source": "Launch Library 2 catalogue",
-      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/8effc13a-c658-4d2e-9f15-8dba4d7fe2dd/",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/8effc13a-c658-4d2e-9f15-8dba4d7fe2dd/",
+      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/8effc13a-c658-4d2e-9f15-8dba4d7fe2dd/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/8effc13a-c658-4d2e-9f15-8dba4d7fe2dd/?format=json",
       "image": "",
       "status": "catalogue_description"
     },
@@ -515,21 +485,6 @@
       "source": "SpaceX official mission archive",
       "official_url": "https://www.spacex.com/launches",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/ad358a4d-c541-409b-9366-9c2f2da4aeb9/?format=json",
-      "image": "",
-      "status": "catalogue_description"
-    },
-    {
-      "id": "mission:b81156da-c0b8-46c8-aebd-8af8d2be83cd",
-      "name": "Happily Ever Faster (BlackSky Gen-3 5)",
-      "date": "2026-09-11",
-      "country": "New Zealand",
-      "agency": "Rocket Lab",
-      "description": "Note: Payload and customer identities were not publicly announced.\r\n\r\n5th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
-      "mission_type": "Earth Science",
-      "kind": "Scientific / historical",
-      "source": "Rocket Lab official mission archive",
-      "official_url": "https://rocketlabcorp.com/missions/launches/",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/b81156da-c0b8-46c8-aebd-8af8d2be83cd/",
       "image": "",
       "status": "catalogue_description"
     }
