@@ -17,6 +17,7 @@ OUTPUT_FILE = DATA_DIR / "missions.json"
 SOURCES_FILE = DATA_DIR / "official_sources.json"
 
 USER_AGENT = "all-space-missions-github-action/1.0"
+
 WIKIDATA_LOOKUPS_PER_RUN = 8
 WIKIPEDIA_LOOKUPS_PER_RUN = 12
 
@@ -35,12 +36,70 @@ OFFICIAL_DOMAINS = (
     ".mbrsc.ae",
     ".roscosmos.ru",
     ".iki.cosmos.ru",
+    ".spacex.com",
+    ".rocketlabcorp.com",
+    ".rocketlabusa.com",
+    ".ulalaunch.com",
+    ".blueorigin.com",
+    ".arianespace.com",
 )
+
+OFFICIAL_ARCHIVES = {
+    "spacex": {
+        "agency": "SpaceX",
+        "url": "https://www.spacex.com/launches",
+    },
+    "rocketlab": {
+        "agency": "Rocket Lab",
+        "url": "https://rocketlabcorp.com/missions/launches/",
+    },
+    "unitedlaunchalliance": {
+        "agency": "United Launch Alliance",
+        "url": "https://www.ulalaunch.com/missions",
+    },
+    "blueorigin": {
+        "agency": "Blue Origin",
+        "url": "https://www.blueorigin.com/missions",
+    },
+    "isro": {
+        "agency": "ISRO",
+        "url": "https://www.isro.gov.in/ISRO_EN/SpacecraftMissions.html",
+    },
+    "indianspace researchorganisation": {
+        "agency": "ISRO",
+        "url": "https://www.isro.gov.in/ISRO_EN/SpacecraftMissions.html",
+    },
+    "chinanational spaceadministration": {
+        "agency": "CNSA",
+        "url": "https://www.cnsa.gov.cn/english/",
+    },
+    "jaxa": {
+        "agency": "JAXA",
+        "url": "https://www.jaxa.jp/projects/index_e.html",
+    },
+    "europeanspaceagency": {
+        "agency": "ESA",
+        "url": "https://www.esa.int/Science_Exploration/Space_Science",
+    },
+    "arianespace": {
+        "agency": "Arianespace",
+        "url": "https://www.arianespace.com/",
+    },
+    "roscosmos": {
+        "agency": "Roscosmos",
+        "url": "https://www.roscosmos.ru/",
+    },
+    "koreaaerospace researchinstitute": {
+        "agency": "KARI",
+        "url": "https://www.kari.re.kr/eng/",
+    },
+}
 
 
 class DescriptionParser(HTMLParser):
     def __init__(self) -> None:
         super().__init__()
+
         self.meta_description = ""
         self.paragraphs: list[str] = []
         self.in_paragraph = False
@@ -54,7 +113,9 @@ class DescriptionParser(HTMLParser):
         attributes = dict(attrs)
 
         if tag.lower() == "meta":
-            name = (attributes.get("name") or "").lower()
+            name = (
+                attributes.get("name") or ""
+            ).lower()
 
             if name == "description":
                 self.meta_description = (
@@ -66,8 +127,13 @@ class DescriptionParser(HTMLParser):
             self.current = []
 
     def handle_endtag(self, tag: str) -> None:
-        if tag.lower() == "p" and self.in_paragraph:
-            text = clean_text(" ".join(self.current))
+        if (
+            tag.lower() == "p"
+            and self.in_paragraph
+        ):
+            text = clean_text(
+                " ".join(self.current)
+            )
 
             if len(text) >= 80:
                 self.paragraphs.append(text)
@@ -85,7 +151,11 @@ def clean_text(value: str) -> str:
 
 
 def normalise(value: str) -> str:
-    return re.sub(r"[^a-z0-9]+", "", value.lower())
+    return re.sub(
+        r"[^a-z0-9]+",
+        "",
+        value.lower(),
+    )
 
 
 def download(
@@ -104,23 +174,50 @@ def download(
 
     for attempt in range(retries):
         try:
-            with urlopen(request, timeout=timeout) as response:
+            with urlopen(
+                request,
+                timeout=timeout,
+            ) as response:
                 return response.read()
 
         except HTTPError as error:
-            if error.code not in {429, 500, 502, 503, 504}:
+            if error.code not in {
+                429,
+                500,
+                502,
+                503,
+                504,
+            }:
                 raise
 
-            retry_after = error.headers.get("Retry-After")
+            retry_after = error.headers.get(
+                "Retry-After"
+            )
 
             try:
-                wait_seconds = int(retry_after)
-            except (TypeError, ValueError):
-                wait_seconds = 10 * (attempt + 1)
+                wait_seconds = int(
+                    retry_after
+                )
+            except (
+                TypeError,
+                ValueError,
+            ):
+                wait_seconds = 10 * (
+                    attempt + 1
+                )
 
-            time.sleep(min(wait_seconds, 60))
+            print(
+                f"HTTP {error.code}. "
+                f"Retrying in {wait_seconds} seconds..."
+            )
 
-    raise RuntimeError(f"Could not download: {url}")
+            time.sleep(
+                min(wait_seconds, 60)
+            )
+
+    raise RuntimeError(
+        f"Could not download: {url}"
+    )
 
 
 def download_json(
@@ -135,7 +232,9 @@ def download_json(
         retries=retries,
     )
 
-    return json.loads(content.decode("utf-8"))
+    return json.loads(
+        content.decode("utf-8")
+    )
 
 
 def launch_library_url() -> str:
@@ -154,18 +253,27 @@ def launch_library_url() -> str:
     }
 
     return (
-        "https://ll.thespacedevs.com/2.3.0/launches/?"
+        "https://ll.thespacedevs.com/"
+        "2.3.0/launches/?"
         + urlencode(parameters)
     )
 
 
-def load_official_sources() -> dict[str, dict[str, str]]:
+def load_official_sources() -> dict:
     if not SOURCES_FILE.exists():
         return {}
 
-    raw = json.loads(
-        SOURCES_FILE.read_text(encoding="utf-8")
-    )
+    try:
+        raw = json.loads(
+            SOURCES_FILE.read_text(
+                encoding="utf-8"
+            )
+        )
+    except (
+        OSError,
+        json.JSONDecodeError,
+    ):
+        return {}
 
     return {
         normalise(name): details
@@ -174,9 +282,12 @@ def load_official_sources() -> dict[str, dict[str, str]]:
 
 
 def save_official_sources(
-    sources: dict[str, dict[str, str]],
+    sources: dict,
 ) -> None:
-    DATA_DIR.mkdir(parents=True, exist_ok=True)
+    DATA_DIR.mkdir(
+        parents=True,
+        exist_ok=True,
+    )
 
     SOURCES_FILE.write_text(
         json.dumps(
@@ -194,7 +305,6 @@ def is_official_url(url: str) -> bool:
         hostname = (
             urlparse(url).hostname or ""
         ).lower()
-
     except ValueError:
         return False
 
@@ -205,18 +315,37 @@ def is_official_url(url: str) -> bool:
     )
 
 
+def provider_archive(
+    provider_name: str,
+) -> dict | None:
+    provider_key = normalise(
+        provider_name
+    )
+
+    for known_key, archive in (
+        OFFICIAL_ARCHIVES.items()
+    ):
+        if (
+            known_key in provider_key
+            or provider_key in known_key
+        ):
+            return archive
+
+    return None
+
+
 def wikidata_official_source(
     mission_name: str,
     agency_name: str,
-) -> dict[str, str] | None:
-    """Find an official agency URL through Wikidata."""
-
+) -> dict | None:
     try:
         search_url = (
             "https://www.wikidata.org/w/api.php?"
             + urlencode(
                 {
-                    "action": "wbsearchentities",
+                    "action": (
+                        "wbsearchentities"
+                    ),
                     "search": mission_name,
                     "language": "en",
                     "format": "json",
@@ -233,8 +362,13 @@ def wikidata_official_source(
 
         matches = [
             item
-            for item in search.get("search", [])
-            if normalise(item.get("label", ""))
+            for item in search.get(
+                "search",
+                [],
+            )
+            if normalise(
+                item.get("label", "")
+            )
             == normalise(mission_name)
         ]
 
@@ -250,7 +384,9 @@ def wikidata_official_source(
             "https://www.wikidata.org/w/api.php?"
             + urlencode(
                 {
-                    "action": "wbgetentities",
+                    "action": (
+                        "wbgetentities"
+                    ),
                     "ids": ids,
                     "props": "claims",
                     "format": "json",
@@ -262,16 +398,33 @@ def wikidata_official_source(
             entity_url,
             timeout=8,
             retries=1,
-        ).get("entities", {})
+        ).get(
+            "entities",
+            {},
+        )
 
         for entity in entities.values():
-            claims = entity.get("claims", {})
+            claims = entity.get(
+                "claims",
+                {},
+            )
 
-            for claim in claims.get("P856", []):
+            for claim in claims.get(
+                "P856",
+                [],
+            ):
                 value = (
-                    claim.get("mainsnak", {})
-                    .get("datavalue", {})
-                    .get("value")
+                    claim.get(
+                        "mainsnak",
+                        {},
+                    )
+                    .get(
+                        "datavalue",
+                        {},
+                    )
+                    .get(
+                        "value"
+                    )
                 )
 
                 if (
@@ -288,7 +441,7 @@ def wikidata_official_source(
 
     except Exception as error:
         print(
-            f"Official-source lookup failed for "
+            f"Wikidata lookup failed for "
             f"{mission_name}: {error}"
         )
 
@@ -297,37 +450,49 @@ def wikidata_official_source(
 
 def wikipedia_description(
     mission_name: str,
-) -> dict[str, str] | None:
-    """Use Wikipedia only as a fallback."""
-
+) -> dict | None:
     try:
-        title = mission_name.replace(" ", "_")
+        title = mission_name.replace(
+            " ",
+            "_",
+        )
 
-        summary_url = (
-            "https://en.wikipedia.org/api/rest_v1/"
-            "page/summary/"
+        url = (
+            "https://en.wikipedia.org/"
+            "api/rest_v1/page/summary/"
             + title
         )
 
-        summary = download_json(
-            summary_url,
+        data = download_json(
+            url,
             timeout=8,
             retries=1,
         )
 
         description = str(
-            summary.get("extract") or ""
+            data.get("extract") or ""
         ).strip()
 
         page_url = str(
-            summary.get("content_urls", {})
-            .get("desktop", {})
-            .get("page", "")
+            data.get(
+                "content_urls",
+                {},
+            )
+            .get(
+                "desktop",
+                {},
+            )
+            .get(
+                "page",
+                "",
+            )
         )
 
         if description and page_url:
             return {
-                "agency": "Wikipedia (fallback)",
+                "agency": (
+                    "Wikipedia (fallback)"
+                ),
                 "url": page_url,
                 "description": description,
             }
@@ -338,13 +503,43 @@ def wikipedia_description(
     return None
 
 
+def get_page_description(
+    url: str,
+) -> str:
+    parser = DescriptionParser()
+
+    content = download(
+        url,
+        "text/html,*/*",
+        timeout=15,
+        retries=1,
+    )
+
+    parser.feed(
+        content.decode(
+            "utf-8",
+            errors="replace",
+        )
+    )
+
+    if parser.meta_description:
+        return parser.meta_description
+
+    return " ".join(
+        parser.paragraphs[:2]
+    ).strip()
+
+
 def is_launch_only_record(
     name: str,
     mission_type: str,
 ) -> bool:
     lowered = name.lower()
 
-    if mission_type.lower() == "government/top secret":
+    if (
+        mission_type.lower()
+        == "government/top secret"
+    ):
         return True
 
     if re.fullmatch(
@@ -373,12 +568,12 @@ def is_launch_only_record(
     )
 
 
-def resolve_official_source(
+def resolve_source(
     mission_name: str,
     mission: dict,
-    agency_name: str,
-    known_sources: dict[str, dict[str, str]],
-) -> dict[str, str] | None:
+    provider_name: str,
+    known_sources: dict,
+) -> dict | None:
     known = known_sources.get(
         normalise(mission_name)
     )
@@ -387,7 +582,11 @@ def resolve_official_source(
         return known
 
     for candidate in (
-        mission.get("info_urls", []) or []
+        mission.get(
+            "info_urls",
+            [],
+        )
+        or []
     ):
         if (
             isinstance(candidate, str)
@@ -395,38 +594,13 @@ def resolve_official_source(
         ):
             return {
                 "agency": (
-                    agency_name
+                    provider_name
                     or "Official agency"
                 ),
                 "url": candidate,
             }
 
     return None
-
-
-def get_official_description(url: str) -> str:
-    parser = DescriptionParser()
-
-    content = download(
-        url,
-        "text/html,*/*",
-        timeout=15,
-        retries=1,
-    )
-
-    parser.feed(
-        content.decode(
-            "utf-8",
-            errors="replace",
-        )
-    )
-
-    if parser.meta_description:
-        return parser.meta_description
-
-    return " ".join(
-        parser.paragraphs[:2]
-    ).strip()
 
 
 def get_missions() -> list[dict]:
@@ -439,25 +613,36 @@ def get_missions() -> list[dict]:
         launch_library_url()
     )
 
-    official_sources = load_official_sources()
+    known_sources = (
+        load_official_sources()
+    )
 
     missions = []
-    pending = 0
     wikidata_lookups = 0
     wikipedia_lookups = 0
 
-    for launch in data.get("results", []):
-        mission = launch.get("mission") or {}
+    for launch in data.get(
+        "results",
+        [],
+    ):
+        mission = (
+            launch.get("mission")
+            or {}
+        )
 
         mission_name = str(
-            mission.get("name") or ""
+            mission.get("name")
+            or ""
         ).strip()
 
         mission_type = str(
-            mission.get("type") or ""
+            mission.get("type")
+            or ""
         ).strip()
 
-        launch_date = launch.get("net")
+        launch_date = launch.get(
+            "net"
+        )
 
         if (
             not mission_name
@@ -472,14 +657,23 @@ def get_missions() -> list[dict]:
         ):
             continue
 
-        status = launch.get("status") or {}
+        status = (
+            launch.get("status")
+            or {}
+        )
 
         status_name = str(
-            status.get("name", "")
+            status.get(
+                "name",
+                "",
+            )
         ).lower()
 
         status_abbrev = str(
-            status.get("abbrev", "")
+            status.get(
+                "abbrev",
+                "",
+            )
         ).lower()
 
         completed = (
@@ -489,9 +683,11 @@ def get_missions() -> list[dict]:
                 "failure",
                 "partial failure",
             }
-            or "successful" in status_name
+            or "successful"
+            in status_name
             or status_name == "failure"
-            or "partial failure" in status_name
+            or "partial failure"
+            in status_name
         )
 
         if not completed:
@@ -509,39 +705,48 @@ def get_missions() -> list[dict]:
             "",
         )
 
-        source = resolve_official_source(
+        source = resolve_source(
             mission_name,
             mission,
             provider_name,
-            official_sources,
+            known_sources,
         )
 
-        launch_library_description = str(
-            mission.get("description") or ""
+        archive = provider_archive(
+            provider_name
+        )
+
+        launch_description = str(
+            mission.get(
+                "description"
+            )
+            or ""
         ).strip()
 
-        description = launch_library_description
+        description = launch_description
         source_name = (
-            "Launch Library 2"
-            " (official verification pending)"
+            "Launch Library 2 catalogue"
         )
-        official_url = ""
-        record_status = (
-            "official_description_pending"
+        source_url = launch.get(
+            "url",
+            "",
+        )
+        status_value = (
+            "catalogue_description"
         )
 
         if source:
             try:
                 official_description = (
-                    get_official_description(
+                    get_page_description(
                         source["url"]
                     )
                 )
-
             except Exception as error:
                 print(
-                    f"Could not read official page "
-                    f"for {mission_name}: {error}"
+                    f"Could not read official "
+                    f"page for {mission_name}: "
+                    f"{error}"
                 )
                 official_description = ""
 
@@ -551,37 +756,37 @@ def get_missions() -> list[dict]:
                     "agency",
                     "Official agency",
                 )
-                official_url = source["url"]
-                record_status = (
+                source_url = source["url"]
+                status_value = (
                     "official_description"
                 )
 
         if (
-            not official_url
+            status_value
+            == "catalogue_description"
             and wikidata_lookups
             < WIKIDATA_LOOKUPS_PER_RUN
         ):
             wikidata_lookups += 1
 
-            discovered = wikidata_official_source(
-                mission_name,
-                provider_name,
+            discovered = (
+                wikidata_official_source(
+                    mission_name,
+                    provider_name,
+                )
             )
 
             if discovered:
-                official_sources[
+                known_sources[
                     normalise(mission_name)
                 ] = discovered
 
-                source = discovered
-
                 try:
                     official_description = (
-                        get_official_description(
+                        get_page_description(
                             discovered["url"]
                         )
                     )
-
                 except Exception:
                     official_description = ""
 
@@ -590,15 +795,16 @@ def get_missions() -> list[dict]:
                     source_name = discovered[
                         "agency"
                     ]
-                    official_url = discovered[
+                    source_url = discovered[
                         "url"
                     ]
-                    record_status = (
+                    status_value = (
                         "official_description"
                     )
 
         if (
-            not official_url
+            status_value
+            == "catalogue_description"
             and wikipedia_lookups
             < WIKIPEDIA_LOOKUPS_PER_RUN
         ):
@@ -615,25 +821,53 @@ def get_missions() -> list[dict]:
                 source_name = fallback[
                     "agency"
                 ]
-                official_url = fallback[
+                source_url = fallback[
                     "url"
                 ]
-                record_status = (
+                status_value = (
                     "wikipedia_fallback"
                 )
 
         if not description:
-            pending += 1
-            continue
+            description = (
+                "Public mission description "
+                "is not currently available."
+            )
+            status_value = (
+                "description_unavailable"
+            )
 
-        pad = launch.get("pad") or {}
-        country = pad.get("country") or {}
+        if (
+            status_value
+            == "catalogue_description"
+            and archive
+        ):
+            source_name = (
+                f"{archive['agency']} "
+                "official mission archive"
+            )
+            source_url = archive["url"]
+
+        pad = (
+            launch.get("pad")
+            or {}
+        )
+
+        country = (
+            pad.get("country")
+            or {}
+        )
 
         missions.append(
             {
                 "id": (
-                    f"mission:"
-                    f"{launch.get('id')}"
+                    "mission:"
+                    + str(
+                        launch.get(
+                            "id",
+                            "",
+                        )
+                    )
                 ),
                 "name": mission_name,
                 "date": launch_date[:10],
@@ -643,14 +877,22 @@ def get_missions() -> list[dict]:
                 ),
                 "agency": (
                     (
-                        source.get("agency")
+                        source.get(
+                            "agency",
+                            "",
+                        )
                         if source
                         else ""
                     )
-                    or provider.get(
-                        "name",
-                        "",
+                    or (
+                        archive.get(
+                            "agency",
+                            "",
+                        )
+                        if archive
+                        else ""
                     )
+                    or provider_name
                 ),
                 "description": description,
                 "mission_type": mission_type,
@@ -658,28 +900,23 @@ def get_missions() -> list[dict]:
                     "Scientific / historical"
                 ),
                 "source": source_name,
-                "official_url": official_url,
+                "official_url": source_url,
                 "url": launch.get(
                     "url",
                     "",
                 ),
                 "image": "",
-                "status": record_status,
+                "status": status_value,
             }
         )
 
     print(
-        f"Added {len(missions):,} missions "
-        "with available descriptions."
-    )
-
-    print(
-        f"Left {pending:,} missions pending "
-        "official-source mapping."
+        f"Collected {len(missions):,} "
+        "mission records."
     )
 
     save_official_sources(
-        official_sources
+        known_sources
     )
 
     return missions
@@ -690,21 +927,20 @@ def load_manual_records() -> list[dict]:
         return []
 
     try:
-        previous = json.loads(
+        data = json.loads(
             OUTPUT_FILE.read_text(
                 encoding="utf-8"
             )
         )
-
     except (
         OSError,
         json.JSONDecodeError,
     ):
         return []
 
-    records = []
+    manual_records = []
 
-    for record in previous.get(
+    for record in data.get(
         "missions",
         [],
     ):
@@ -721,9 +957,9 @@ def load_manual_records() -> list[dict]:
         ):
             continue
 
-        records.append(record)
+        manual_records.append(record)
 
-    return records
+    return manual_records
 
 
 def remove_duplicates(
@@ -732,15 +968,26 @@ def remove_duplicates(
     unique: dict[str, dict] = {}
 
     for record in records:
-        if record.get("id"):
-            unique[record["id"]] = record
+        record_id = record.get(
+            "id"
+        )
 
-    return list(unique.values())
+        if record_id:
+            unique[record_id] = record
+
+    return list(
+        unique.values()
+    )
 
 
 def main() -> None:
-    manual_records = load_manual_records()
-    downloaded_missions = get_missions()
+    manual_records = (
+        load_manual_records()
+    )
+
+    downloaded_missions = (
+        get_missions()
+    )
 
     missions = remove_duplicates(
         manual_records
@@ -769,10 +1016,11 @@ def main() -> None:
             .replace("+00:00", "Z")
         ),
         "sources": [
-            "Launch Library 2",
-            "Official agency mission pages",
+            "Official agency pages",
+            "Official launch-provider archives",
             "Wikidata",
             "Wikipedia",
+            "Launch Library 2 catalogue",
         ],
         "missions": missions,
     }
@@ -793,8 +1041,9 @@ def main() -> None:
     )
 
     print(
-        f"Wrote {len(missions):,} mission "
-        f"records to {OUTPUT_FILE}"
+        f"Wrote {len(missions):,} "
+        f"mission records to "
+        f"{OUTPUT_FILE}"
     )
 
 
