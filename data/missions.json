@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T05:28:02Z",
+  "generated_at": "2026-12-29T05:42:40Z",
   "sources": [
     "Launch Library 2",
     "GCAT · Jonathan McDowell"
@@ -14,7 +14,7 @@
       "description": "Vega-C | IRIDE 1",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193950.jpeg"
     },
     {
@@ -26,7 +26,7 @@
       "description": "Electron | The Fast And The Curious (BlackSky Gen-3 7)",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg"
     },
     {
@@ -38,7 +38,7 @@
       "description": "Smart Dragon 3 | Geely Constellation Group 07",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/smart_dragon_3__image_thumbnail_20240925074607.jpeg"
     },
     {
@@ -62,7 +62,7 @@
       "description": "Long March 4B | Yaogan 56-04 to 09",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_thumbnail_20251209044052.jpeg"
     },
     {
@@ -74,7 +74,7 @@
       "description": "Soyuz 2.1b/Fregat | Kosmos 2626? (EKS 7/Tundra 7)",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/82949491-5117-4e7c-8d48-10304d2868ca/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/82949491-5117-4e7c-8d48-10304d2868ca/",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg"
     },
     {
@@ -122,7 +122,7 @@
       "description": "Kuaizhou 1A | CentiSpace-1 Group 07-01 & 02",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_1a_lau_image_thumbnail_20251206092920.jpeg"
     },
     {
@@ -134,7 +134,7 @@
       "description": "Long March 8A | SatNet LEO Group 32",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/b6d8c3ba-e676-4366-b3fe-5769486a91ce/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/b6d8c3ba-e676-4366-b3fe-5769486a91ce/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-8a_launch_2_image_thumbnail_20251206093108.jpeg"
     },
     {
@@ -158,7 +158,7 @@
       "description": "Long March 6A | Yaogan 50-05",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/71b49ac5-941f-4804-9943-e9346877914a/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/71b49ac5-941f-4804-9943-e9346877914a/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_6a__image_thumbnail_20251209050224.jpeg"
     },
     {
@@ -182,7 +182,7 @@
       "description": "HASTE | Blizzard",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/04522dea-1450-48f5-bc9d-2d7f1e637f9b/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/04522dea-1450-48f5-bc9d-2d7f1e637f9b/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg"
     },
     {
@@ -194,7 +194,7 @@
       "description": "Kinetica 1 | 2 satellites",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/987c220c-0e1f-41ed-95b4-5980efa8e907/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/987c220c-0e1f-41ed-95b4-5980efa8e907/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193659.png"
     },
     {
@@ -206,7 +206,7 @@
       "description": "Electron | Insight In Shining Armor (BlackSky Gen-3 6)",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg"
     },
     {
@@ -218,7 +218,7 @@
       "description": "Long March 12 | SatNet LEO Group 31",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/5ce59e3a-c343-430f-ae4e-e608ba536754/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/5ce59e3a-c343-430f-ae4e-e608ba536754/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_thumbnail_20241128132937.jpeg"
     },
     {
@@ -254,7 +254,7 @@
       "description": "Angara 1.2 | Kosmos 2622-2625?",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a2987e9d-6996-4d39-a386-4de61b3f122d/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a2987e9d-6996-4d39-a386-4de61b3f122d/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/angara_1.2_-_ko_image_thumbnail_20261211063000.jpeg"
     },
     {
@@ -266,7 +266,7 @@
       "description": "Long March 4B | Gaofen 7-02",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/4fa7ff46-0475-41a1-ab4b-3eeea7386f54/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/4fa7ff46-0475-41a1-ab4b-3eeea7386f54/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_thumbnail_20251209044052.jpeg"
     },
     {
@@ -278,7 +278,7 @@
       "description": "Long March 4B | Yaogan 56-22 to 27",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/269aaac7-1875-4fd8-88df-dadfdea16c50/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/269aaac7-1875-4fd8-88df-dadfdea16c50/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_thumbnail_20251209044052.jpeg"
     },
     {
@@ -314,7 +314,7 @@
       "description": "Falcon 9 Block 5 | CHORUS",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/8bf5f61e-a7e1-41e6-aede-7b87e4beebab/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/8bf5f61e-a7e1-41e6-aede-7b87e4beebab/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg"
     },
     {
@@ -326,7 +326,7 @@
       "description": "Soyuz 2.1b | 16 x Rassvet-3",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg"
     },
     {
@@ -338,7 +338,7 @@
       "description": "Kuaizhou 11 | DEAR-6 & DEAR-11",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/e2523821-9760-4cb4-ad1f-7ce2e30419bd/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/e2523821-9760-4cb4-ad1f-7ce2e30419bd/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_thumbnail_20240520155835.jpeg"
     },
     {
@@ -350,7 +350,7 @@
       "description": "Kinetica 1 | Tiangang Group 01",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/8b46d360-6b3b-423f-9036-d5568e485624/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/8b46d360-6b3b-423f-9036-d5568e485624/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193659.png"
     },
     {
