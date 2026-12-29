@@ -66,13 +66,5 @@
   "Akatsuki": {
     "agency": "JAXA",
     "url": "https://www.jaxa.jp/projects/sat/planet_c/index_e.html"
-  },
-  "BepiColombo": {
-    "agency": "ESA / JAXA",
-    "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo"
-  },
-  "JUICE": {
-    "agency": "ESA",
-    "url": "https://www.esa.int/Science_Exploration/Space_Science/Juice"
   }
 }
