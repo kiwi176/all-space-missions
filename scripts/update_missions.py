@@ -7,20 +7,40 @@ import time
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.error import HTTPError
+from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT_FILE = ROOT / "data" / "missions.json"
 
-LAUNCH_LIBRARY_URL = (
-    "https://ll.thespacedevs.com/2.3.0/launches/"
-    "?limit=100&mode=list&ordering=-net"
-)
-
 GCAT_URL = "https://planet4589.org/space/gcat/tsv/cat/psatcat.tsv"
 
 USER_AGENT = "all-space-missions-github-action/1.0"
+
+
+def launch_library_url() -> str:
+    """Return a URL for the newest launches that have already happened."""
+
+    now = (
+        datetime.now(timezone.utc)
+        .replace(microsecond=0)
+        .isoformat()
+        .replace("+00:00", "Z")
+    )
+
+    parameters = {
+        "limit": "100",
+        "mode": "list",
+        "ordering": "-net",
+        "net__lte": now,
+    }
+
+    return (
+        "https://ll.thespacedevs.com/2.3.0/launches/"
+        + "?"
+        + urlencode(parameters)
+    )
 
 
 def download(url: str) -> bytes:
@@ -48,29 +68,31 @@ def download(url: str) -> bytes:
             except (TypeError, ValueError):
                 wait_seconds = 10 * (attempt + 1)
 
-            # Never wait longer than 60 seconds.
             wait_seconds = min(wait_seconds, 60)
 
             print(
-                f"HTTP {error.code} from {url}. "
+                f"HTTP {error.code} received. "
                 f"Retrying in {wait_seconds} seconds..."
             )
 
             time.sleep(wait_seconds)
 
     raise RuntimeError(
-        f"Could not download {url} after three attempts."
+        f"Could not download the data after three attempts: {url}"
     )
 
 
 def download_json(url: str) -> dict:
-    return json.loads(download(url).decode("utf-8"))
+    content = download(url)
+    return json.loads(content.decode("utf-8"))
 
 
 def get_launches() -> list[dict]:
-    print("Downloading the newest Launch Library records...")
+    url = launch_library_url()
 
-    data = download_json(LAUNCH_LIBRARY_URL)
+    print("Downloading completed Launch Library records...")
+    data = download_json(url)
+
     missions = []
 
     for launch in data.get("results", []):
@@ -88,13 +110,11 @@ def get_launches() -> list[dict]:
         except ValueError:
             continue
 
-        # Exclude future planned launches.
         if launch_date > datetime.now(timezone.utc):
             continue
 
         status = (launch.get("status") or {}).get("name", "")
 
-        # Keep completed launches only.
         if status not in {
             "Success",
             "Failure",
@@ -141,38 +161,39 @@ def get_gcat_payloads() -> list[dict]:
     )
 
     lines = raw.splitlines()
-    header_line = None
+    header_index = None
+    headers = None
 
-    for line in lines:
+    for index, line in enumerate(lines):
         cleaned_line = line.lstrip("# ").strip()
 
         if cleaned_line.startswith("JCAT\t"):
-            header_line = cleaned_line
+            header_index = index
+            headers = [
+                column.strip()
+                for column in cleaned_line.split("\t")
+            ]
             break
 
-    if not header_line:
+    if header_index is None or headers is None:
         raise RuntimeError("Could not find the GCAT header.")
-
-    data_lines = [
-        line
-        for line in lines
-        if line and not line.startswith("#")
-    ]
-
-    table_text = header_line + "\n" + "\n".join(data_lines)
-
-    rows = csv.DictReader(
-        io.StringIO(table_text),
-        delimiter="\t",
-    )
 
     payloads = []
 
-    for row in rows:
-        jcat = (row.get("JCAT") or "").strip()
-        object_type = (row.get("Type") or "").strip()
+    for line in lines[header_index + 1:]:
+        if not line or line.lstrip().startswith("#"):
+            continue
 
-        # GCAT types beginning with P represent payloads.
+        values = [
+            value.strip()
+            for value in line.split("\t")
+        ]
+
+        row = dict(zip(headers, values))
+
+        jcat = row.get("JCAT", "").strip()
+        object_type = row.get("Type", "").strip()
+
         if not jcat or not object_type.startswith("P"):
             continue
 
@@ -182,12 +203,10 @@ def get_gcat_payloads() -> list[dict]:
                 "name": (
                     row.get("Name") or jcat
                 ).strip(),
-                "date": (row.get("LDate") or "").strip(),
-                "country": (row.get("State") or "").strip(),
-                "agency": (row.get("Owner") or "").strip(),
-                "description": (
-                    row.get("PL Name") or ""
-                ).strip(),
+                "date": row.get("LDate", "").strip(),
+                "country": row.get("State", "").strip(),
+                "agency": row.get("Owner", "").strip(),
+                "description": row.get("PL Name", "").strip(),
                 "kind": "Spacecraft / payload",
                 "source": "GCAT · Jonathan McDowell",
                 "url": (
@@ -220,6 +239,12 @@ def main() -> None:
     payloads = get_gcat_payloads()
 
     missions = remove_duplicates(launches + payloads)
+
+    if not missions:
+        raise RuntimeError(
+            "No missions were downloaded. "
+            "missions.json was not changed."
+        )
 
     missions.sort(
         key=lambda mission: mission.get("date", ""),
