@@ -127,11 +127,11 @@ def get_launches() -> list[dict]:
             continue
 
         mission = launch.get("mission") or {}
+
         mission_description = (
             mission.get("description") or ""
         ).strip()
 
-        # Do not add records without a real description.
         if not mission_description:
             print(
                 f"Skipping {launch_name}: "
@@ -164,7 +164,10 @@ def get_launches() -> list[dict]:
         )
 
     print(f"Found {len(missions):,} described launches.")
-    print(f"Skipped {skipped:,} records without usable descriptions.")
+    print(
+        f"Skipped {skipped:,} records "
+        "without usable descriptions."
+    )
 
     return missions
 
