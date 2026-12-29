@@ -20,8 +20,6 @@ USER_AGENT = "all-space-missions-github-action/1.0"
 
 
 def launch_library_url() -> str:
-    """Return a URL for the newest launches that have already happened."""
-
     now = (
         datetime.now(timezone.utc)
         .replace(microsecond=0)
@@ -71,28 +69,23 @@ def download(url: str) -> bytes:
             wait_seconds = min(wait_seconds, 60)
 
             print(
-                f"HTTP {error.code} received. "
+                f"HTTP {error.code}. "
                 f"Retrying in {wait_seconds} seconds..."
             )
 
             time.sleep(wait_seconds)
 
-    raise RuntimeError(
-        f"Could not download the data after three attempts: {url}"
-    )
+    raise RuntimeError(f"Could not download: {url}")
 
 
 def download_json(url: str) -> dict:
-    content = download(url)
-    return json.loads(content.decode("utf-8"))
+    return json.loads(download(url).decode("utf-8"))
 
 
 def get_launches() -> list[dict]:
-    url = launch_library_url()
-
     print("Downloading completed Launch Library records...")
-    data = download_json(url)
 
+    data = download_json(launch_library_url())
     missions = []
 
     for launch in data.get("results", []):
@@ -103,6 +96,24 @@ def get_launches() -> list[dict]:
         if not launch_id or not launch_name or not network_time:
             continue
 
+        status = launch.get("status") or {}
+        status_name = str(status.get("name", "")).lower()
+        status_abbrev = str(status.get("abbrev", "")).lower()
+
+        completed_status = (
+            status_abbrev in {
+                "success",
+                "failure",
+                "partial failure",
+            }
+            or "successful" in status_name
+            or status_name == "failure"
+            or "partial failure" in status_name
+        )
+
+        if not completed_status:
+            continue
+
         try:
             launch_date = datetime.fromisoformat(
                 network_time.replace("Z", "+00:00")
@@ -111,15 +122,6 @@ def get_launches() -> list[dict]:
             continue
 
         if launch_date > datetime.now(timezone.utc):
-            continue
-
-        status = (launch.get("status") or {}).get("name", "")
-
-        if status not in {
-            "Success",
-            "Failure",
-            "Partial Failure",
-        }:
             continue
 
         mission = launch.get("mission") or {}
@@ -136,7 +138,8 @@ def get_launches() -> list[dict]:
                 "country": country.get("name", ""),
                 "agency": provider.get("name", ""),
                 "description": (
-                    mission.get("description") or launch_name
+                    mission.get("description")
+                    or launch_name
                 ),
                 "kind": "Launch record",
                 "source": "Launch Library 2",
@@ -152,6 +155,17 @@ def get_launches() -> list[dict]:
     return missions
 
 
+def normalise_header(value: str) -> str:
+    return (
+        value.strip()
+        .lstrip("#")
+        .strip()
+        .lower()
+        .replace(" ", "")
+        .replace("_", "")
+    )
+
+
 def get_gcat_payloads() -> list[dict]:
     print("Downloading GCAT payload catalogue...")
 
@@ -165,14 +179,14 @@ def get_gcat_payloads() -> list[dict]:
     headers = None
 
     for index, line in enumerate(lines):
-        cleaned_line = line.lstrip("# ").strip()
+        cleaned = line.lstrip("# ").strip()
 
-        if cleaned_line.startswith("JCAT\t"):
-            header_index = index
+        if cleaned.startswith("JCAT\t"):
             headers = [
-                column.strip()
-                for column in cleaned_line.split("\t")
+                normalise_header(column)
+                for column in cleaned.split("\t")
             ]
+            header_index = index
             break
 
     if header_index is None or headers is None:
@@ -191,22 +205,28 @@ def get_gcat_payloads() -> list[dict]:
 
         row = dict(zip(headers, values))
 
-        jcat = row.get("JCAT", "").strip()
-        object_type = row.get("Type", "").strip()
+        jcat = row.get("jcat", "")
+        object_type = row.get("type", "")
 
-        if not jcat or not object_type.startswith("P"):
+        if not jcat or not object_type.upper().startswith("P"):
             continue
 
         payloads.append(
             {
                 "id": f"gcat:{jcat}",
-                "name": (
-                    row.get("Name") or jcat
-                ).strip(),
-                "date": row.get("LDate", "").strip(),
-                "country": row.get("State", "").strip(),
-                "agency": row.get("Owner", "").strip(),
-                "description": row.get("PL Name", "").strip(),
+                "name": row.get("name") or jcat,
+                "date": (
+                    row.get("launchdate")
+                    or row.get("ldate")
+                    or ""
+                ),
+                "country": row.get("state", ""),
+                "agency": row.get("owner", ""),
+                "description": (
+                    row.get("plname")
+                    or row.get("pl name")
+                    or ""
+                ),
                 "kind": "Spacecraft / payload",
                 "source": "GCAT · Jonathan McDowell",
                 "url": (
@@ -221,15 +241,13 @@ def get_gcat_payloads() -> list[dict]:
 
 
 def remove_duplicates(records: list[dict]) -> list[dict]:
-    unique_records = {}
+    unique = {}
 
     for record in records:
-        record_id = record.get("id")
+        if record.get("id"):
+            unique[record["id"]] = record
 
-        if record_id:
-            unique_records[record_id] = record
-
-    return list(unique_records.values())
+    return list(unique.values())
 
 
 def main() -> None:
@@ -237,7 +255,6 @@ def main() -> None:
 
     launches = get_launches()
     payloads = get_gcat_payloads()
-
     missions = remove_duplicates(launches + payloads)
 
     if not missions:
@@ -281,8 +298,7 @@ def main() -> None:
     )
 
     print(
-        f"Wrote {len(missions):,} records to "
-        f"{OUTPUT_FILE}"
+        f"Wrote {len(missions):,} records to {OUTPUT_FILE}"
     )
 
 
