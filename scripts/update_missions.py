@@ -99,7 +99,6 @@ OFFICIAL_ARCHIVES = {
 class DescriptionParser(HTMLParser):
     def __init__(self) -> None:
         super().__init__()
-
         self.meta_description = ""
         self.paragraphs: list[str] = []
         self.in_paragraph = False
@@ -325,13 +324,86 @@ def provider_archive(
     for known_key, archive in (
         OFFICIAL_ARCHIVES.items()
     ):
+        known_key_normalised = normalise(
+            known_key
+        )
+
         if (
-            known_key in provider_key
-            or provider_key in known_key
+            known_key_normalised in provider_key
+            or provider_key in known_key_normalised
         ):
             return archive
 
     return None
+
+
+def should_skip_record(
+    mission_name: str,
+    mission_type: str,
+    description: str,
+) -> bool:
+    text = (
+        f"{mission_name} "
+        f"{mission_type} "
+        f"{description}"
+    ).lower()
+
+    blocked_phrases = (
+        "not publicly announced",
+        "customer identities were not publicly announced",
+        "payload identities were not publicly announced",
+        "confidential customer",
+        "undisclosed customer",
+        "classified payload",
+        "national security payload",
+        "military payload",
+        "government/top secret",
+        "nrol-",
+        "ussf-",
+    )
+
+    return any(
+        phrase in text
+        for phrase in blocked_phrases
+    )
+
+
+def is_launch_only_record(
+    name: str,
+    mission_type: str,
+) -> bool:
+    lowered = name.lower()
+
+    if (
+        mission_type.lower()
+        == "government/top secret"
+    ):
+        return True
+
+    if re.fullmatch(
+        r"\d+ satellites?",
+        lowered,
+    ):
+        return True
+
+    launch_only_terms = (
+        "rideshare",
+        "transporter",
+        "bandwagon",
+        "amazon leo",
+        "starlink group",
+        "usssf-",
+        "nrol-",
+        "yaogan",
+        "kosmos",
+        "satnet leo group",
+        "spacesail polar group",
+    )
+
+    return any(
+        term in lowered
+        for term in launch_only_terms
+    )
 
 
 def wikidata_official_source(
@@ -530,44 +602,6 @@ def get_page_description(
     ).strip()
 
 
-def is_launch_only_record(
-    name: str,
-    mission_type: str,
-) -> bool:
-    lowered = name.lower()
-
-    if (
-        mission_type.lower()
-        == "government/top secret"
-    ):
-        return True
-
-    if re.fullmatch(
-        r"\d+ satellites?",
-        lowered,
-    ):
-        return True
-
-    launch_only_terms = (
-        "rideshare",
-        "transporter",
-        "bandwagon",
-        "amazon leo",
-        "starlink group",
-        "usssf-",
-        "nrol-",
-        "yaogan",
-        "kosmos",
-        "satnet leo group",
-        "spacesail polar group",
-    )
-
-    return any(
-        term in lowered
-        for term in launch_only_terms
-    )
-
-
 def resolve_source(
     mission_name: str,
     mission: dict,
@@ -644,6 +678,13 @@ def get_missions() -> list[dict]:
             "net"
         )
 
+        launch_description = str(
+            mission.get(
+                "description"
+            )
+            or ""
+        ).strip()
+
         if (
             not mission_name
             or not mission_type
@@ -654,6 +695,13 @@ def get_missions() -> list[dict]:
         if is_launch_only_record(
             mission_name,
             mission_type,
+        ):
+            continue
+
+        if should_skip_record(
+            mission_name,
+            mission_type,
+            launch_description,
         ):
             continue
 
@@ -715,13 +763,6 @@ def get_missions() -> list[dict]:
         archive = provider_archive(
             provider_name
         )
-
-        launch_description = str(
-            mission.get(
-                "description"
-            )
-            or ""
-        ).strip()
 
         description = launch_description
         source_name = (
@@ -829,13 +870,7 @@ def get_missions() -> list[dict]:
                 )
 
         if not description:
-            description = (
-                "Public mission description "
-                "is not currently available."
-            )
-            status_value = (
-                "description_unavailable"
-            )
+            continue
 
         if (
             status_value
@@ -1017,7 +1052,7 @@ def main() -> None:
         ),
         "sources": [
             "Official agency pages",
-            "Official launch-provider archives",
+            "Official provider archives",
             "Wikidata",
             "Wikipedia",
             "Launch Library 2 catalogue",
