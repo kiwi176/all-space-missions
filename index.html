@@ -1055,3 +1055,68 @@ missionType = function (record) {
   return originalMissionType(record);
 };
 </script>
+<script>
+ingestLaunches = function (data) {
+  if (!Array.isArray(data.results)) {
+    throw new Error("Unexpected launch response");
+  }
+
+  for (const launch of data.results) {
+    const mission = launch.mission || {};
+    const status = launch.status || {};
+
+    const missionName = String(mission.name || "").trim();
+    const description = String(
+      mission.description || ""
+    ).trim();
+    const missionType = String(
+      mission.type || ""
+    ).trim();
+
+    const completed =
+      ["success", "failure", "partial failure"].includes(
+        String(status.abbrev || "").toLowerCase()
+      ) ||
+      ["launch successful", "failure", "partial failure"].includes(
+        String(status.name || "").toLowerCase()
+      );
+
+    if (
+      !launch.id ||
+      !launch.net ||
+      !missionName ||
+      !description ||
+      !missionType ||
+      Date.parse(launch.net) > Date.now() ||
+      !completed
+    ) {
+      continue;
+    }
+
+    const pad = launch.pad || {};
+    const country = pad.country || {};
+    const provider = launch.launch_service_provider || {};
+    const image = mission.image || {};
+
+    catalog.set("mission:" + launch.id, {
+      id: "mission:" + launch.id,
+      name: missionName,
+      date: launch.net.slice(0, 10),
+      country: country.name || "",
+      agency: provider.name || "",
+      description: description,
+      mission_type: missionType,
+      kind: "Scientific / historical",
+      source: "Launch Library 2",
+      url: launch.url || "",
+      image: image.thumbnail_url || image.image_url || ""
+    });
+  }
+
+  return data.next || "";
+};
+
+ingestGCAT = function () {
+  return 0;
+};
+</script>
