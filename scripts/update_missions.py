@@ -1,6 +1,5 @@
 from __future__ import annotations
 
-import csv
 import json
 import time
 from datetime import datetime, timezone
@@ -12,8 +11,6 @@ from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT_FILE = ROOT / "data" / "missions.json"
-
-GCAT_URL = "https://planet4589.org/space/gcat/tsv/cat/psatcat.tsv"
 
 USER_AGENT = "all-space-missions-github-action/1.0"
 
@@ -28,7 +25,7 @@ def launch_library_url() -> str:
 
     parameters = {
         "limit": "100",
-        "mode": "list",
+        "mode": "normal",
         "ordering": "-net",
         "net__lte": now,
     }
@@ -45,7 +42,7 @@ def download(url: str) -> bytes:
         url,
         headers={
             "User-Agent": USER_AGENT,
-            "Accept": "*/*",
+            "Accept": "application/json",
         },
     )
 
@@ -78,21 +75,49 @@ def download(url: str) -> bytes:
 
 
 def download_json(url: str) -> dict:
-    return json.loads(download(url).decode("utf-8"))
+    content = download(url)
+    return json.loads(content.decode("utf-8"))
 
 
-def get_launches() -> list[dict]:
-    print("Downloading completed Launch Library records...")
+def get_missions() -> list[dict]:
+    print("Downloading described space missions...")
 
     data = download_json(launch_library_url())
     missions = []
+    skipped = 0
 
     for launch in data.get("results", []):
         launch_id = launch.get("id")
-        launch_name = launch.get("name")
-        network_time = launch.get("net")
+        launch_date = launch.get("net")
+        mission = launch.get("mission") or {}
 
-        if not launch_id or not launch_name or not network_time:
+        mission_name = (
+            mission.get("name") or ""
+        ).strip()
+
+        mission_description = (
+            mission.get("description") or ""
+        ).strip()
+
+        # Keep only real missions with real descriptions.
+        if not mission_name or not mission_description:
+            skipped += 1
+            continue
+
+        if not launch_date:
+            skipped += 1
+            continue
+
+        try:
+            parsed_date = datetime.fromisoformat(
+                launch_date.replace("Z", "+00:00")
+            )
+        except ValueError:
+            skipped += 1
+            continue
+
+        if parsed_date > datetime.now(timezone.utc):
+            skipped += 1
             continue
 
         status = launch.get("status") or {}
@@ -111,74 +136,23 @@ def get_launches() -> list[dict]:
         )
 
         if not completed_status:
+            skipped += 1
             continue
 
-        try:
-            launch_date = datetime.fromisoformat(
-                network_time.replace("Z", "+00:00")
-            )
-        except ValueError:
-            continue
-
-        if launch_date > datetime.now(timezone.utc):
-            continue
-
-        mission = launch.get("mission") or {}
+        provider = launch.get("launch_service_provider") or {}
         pad = launch.get("pad") or {}
         country = pad.get("country") or {}
-        provider = launch.get("launch_service_provider") or {}
-        image = launch.get("image") or {}
-
-        rocket = launch.get("rocket") or {}
-        rocket_config = rocket.get("configuration") or {}
-        orbit = mission.get("orbit") or {}
-
-        mission_description = (
-            mission.get("description") or ""
-        ).strip()
-
-        # Create a useful fallback when Launch Library has no description.
-        if not mission_description:
-            provider_name = (
-                provider.get("name")
-                or "the launch provider"
-            )
-
-            rocket_name = (
-                rocket_config.get("name")
-                or "a launch vehicle"
-            )
-
-            mission_description = (
-                f"{launch_name} was launched by "
-                f"{provider_name} using {rocket_name} "
-                f"on {network_time[:10]}."
-            )
-
-            mission_type = mission.get("type")
-            orbit_name = orbit.get("name")
-
-            if mission_type:
-                mission_description += (
-                    f" It was classified as a "
-                    f"{mission_type} mission."
-                )
-
-            if orbit_name:
-                mission_description += (
-                    f" The destination orbit was "
-                    f"{orbit_name}."
-                )
+        image = mission.get("image") or {}
 
         missions.append(
             {
-                "id": f"ll:{launch_id}",
-                "name": mission.get("name") or launch_name,
-                "date": network_time[:10],
+                "id": f"mission:{launch_id}",
+                "name": mission_name,
+                "date": launch_date[:10],
                 "country": country.get("name", ""),
                 "agency": provider.get("name", ""),
                 "description": mission_description,
-                "kind": "Launch record",
+                "kind": "Scientific / historical",
                 "source": "Launch Library 2",
                 "url": launch.get("url", ""),
                 "image": (
@@ -188,117 +162,32 @@ def get_launches() -> list[dict]:
             }
         )
 
-    print(f"Found {len(missions):,} completed launches.")
+    print(f"Found {len(missions):,} described missions.")
+    print(f"Skipped {skipped:,} non-mission records.")
+
     return missions
 
 
-def normalise_header(value: str) -> str:
-    return (
-        value.strip()
-        .lstrip("#")
-        .strip()
-        .lower()
-        .replace(" ", "")
-        .replace("_", "")
-    )
-
-
-def get_gcat_payloads() -> list[dict]:
-    print("Downloading GCAT payload catalogue...")
-
-    raw = download(GCAT_URL).decode(
-        "utf-8",
-        errors="replace",
-    )
-
-    lines = raw.splitlines()
-    header_index = None
-    headers = None
-
-    for index, line in enumerate(lines):
-        cleaned = line.lstrip("# ").strip()
-
-        if cleaned.startswith("JCAT\t"):
-            headers = [
-                normalise_header(column)
-                for column in cleaned.split("\t")
-            ]
-            header_index = index
-            break
-
-    if header_index is None or headers is None:
-        raise RuntimeError("Could not find the GCAT header.")
-
-    payloads = []
-
-    for line in lines[header_index + 1:]:
-        if not line or line.lstrip().startswith("#"):
-            continue
-
-        values = [
-            value.strip()
-            for value in line.split("\t")
-        ]
-
-        row = dict(zip(headers, values))
-
-        jcat = row.get("jcat", "")
-        object_type = row.get("type", "")
-
-        if not jcat or not object_type.upper().startswith("P"):
-            continue
-
-        payloads.append(
-            {
-                "id": f"gcat:{jcat}",
-                "name": row.get("name") or jcat,
-                "date": (
-                    row.get("launchdate")
-                    or row.get("ldate")
-                    or ""
-                ),
-                "country": row.get("state", ""),
-                "agency": row.get("owner", ""),
-                "description": (
-                    row.get("plname")
-                    or row.get("pl name")
-                    or ""
-                ),
-                "kind": "Spacecraft / payload",
-                "source": "GCAT · Jonathan McDowell",
-                "url": (
-                    "https://planet4589.org/space/gcat/index.html"
-                ),
-                "image": "",
-            }
-        )
-
-    print(f"Found {len(payloads):,} GCAT payloads.")
-    return payloads
-
-
 def remove_duplicates(records: list[dict]) -> list[dict]:
-    unique = {}
+    unique_records = {}
 
     for record in records:
         record_id = record.get("id")
 
         if record_id:
-            unique[record_id] = record
+            unique_records[record_id] = record
 
-    return list(unique.values())
+    return list(unique_records.values())
 
 
 def main() -> None:
     print("Starting mission data update...")
 
-    launches = get_launches()
-    payloads = get_gcat_payloads()
-    missions = remove_duplicates(launches + payloads)
+    missions = remove_duplicates(get_missions())
 
     if not missions:
         raise RuntimeError(
-            "No missions were downloaded. "
+            "No described missions were found. "
             "missions.json was not changed."
         )
 
@@ -316,7 +205,6 @@ def main() -> None:
         ),
         "sources": [
             "Launch Library 2",
-            "GCAT · Jonathan McDowell",
         ],
         "missions": missions,
     }
@@ -337,7 +225,7 @@ def main() -> None:
     )
 
     print(
-        f"Wrote {len(missions):,} records to "
+        f"Wrote {len(missions):,} mission records to "
         f"{OUTPUT_FILE}"
     )
 
