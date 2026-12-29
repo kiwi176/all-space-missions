@@ -217,7 +217,10 @@ def get_missions() -> list[dict]:
                 "name": mission_name,
                 "date": launch_date[:10],
                 "country": country.get("name", ""),
-                "agency": source.get("agency") or provider.get("name", ""),
+                "agency": (
+    (source.get("agency") if source else "")
+    or provider.get("name", "")
+),
                 "description": description,
                 "mission_type": mission_type,
                 "kind": "Scientific / historical",
