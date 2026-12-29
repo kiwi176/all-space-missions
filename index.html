@@ -1029,3 +1029,18 @@ if (!document.getElementById("static-catalogue")) {
   });
 }
 </script>
+<script>
+const originalWikiOverview75 = wikiOverview75;
+
+wikiOverview75 = async function (record, node) {
+  await originalWikiOverview75(record, node);
+
+  if (!node.isConnected || !record.description) {
+    return;
+  }
+
+  const description = document.createElement("p");
+  description.textContent = record.description;
+  node.prepend(description);
+};
+</script>
