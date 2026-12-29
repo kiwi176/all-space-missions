@@ -1044,3 +1044,14 @@ wikiOverview75 = async function (record, node) {
   node.prepend(description);
 };
 </script>
+<script>
+const originalMissionType = missionType;
+
+missionType = function (record) {
+  if (record.mission_type) {
+    return record.mission_type;
+  }
+
+  return originalMissionType(record);
+};
+</script>
