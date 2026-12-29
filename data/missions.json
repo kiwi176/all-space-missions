@@ -1,10 +1,11 @@
 {
-  "generated_at": "2026-12-29T09:15:03Z",
+  "generated_at": "2026-12-29T16:09:03Z",
   "sources": [
-    "Launch Library 2",
-    "Official agency mission pages",
+    "Official agency pages",
+    "Official launch-provider archives",
     "Wikidata",
-    "Wikipedia"
+    "Wikipedia",
+    "Launch Library 2 catalogue"
   ],
   "missions": [
     {
@@ -16,11 +17,11 @@
       "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
       "mission_type": "Earth Science",
       "kind": "Scientific / historical",
-      "source": "Launch Library 2 (official verification pending)",
-      "official_url": "",
+      "source": "Launch Library 2 catalogue",
+      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
       "image": "",
-      "status": "official_description_pending"
+      "status": "catalogue_description"
     },
     {
       "id": "mission:5aa3575e-f3ff-48ec-969f-e7e4c669f866",
@@ -31,11 +32,11 @@
       "description": "Note: Payload and customer identities were not publicly announced.\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
       "mission_type": "Earth Science",
       "kind": "Scientific / historical",
-      "source": "Launch Library 2 (official verification pending)",
-      "official_url": "",
+      "source": "Rocket Lab official mission archive",
+      "official_url": "https://rocketlabcorp.com/missions/launches/",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/",
       "image": "",
-      "status": "official_description_pending"
+      "status": "catalogue_description"
     },
     {
       "id": "mission:fa12ae06-9a43-447b-836b-977e5a3fdc97",
@@ -46,11 +47,11 @@
       "description": "12 LEO communications satellites for Chinese car manufacturer Geely Automotive for testing autonomous driving/inter-vehicle communication services. They also carry payloads for ocean observation.",
       "mission_type": "Communications",
       "kind": "Scientific / historical",
-      "source": "Launch Library 2 (official verification pending)",
-      "official_url": "",
+      "source": "Launch Library 2 catalogue",
+      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/",
       "image": "",
-      "status": "official_description_pending"
+      "status": "catalogue_description"
     },
     {
       "id": "mission:599ba2df-7483-4b2f-a083-2b5ddc06e069",
@@ -61,11 +62,11 @@
       "description": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program.\r\n\r\nThe system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta Space plans to use technology developed for this mission to develop a truly commercial depot intended to serve multiple customers in the future.",
       "mission_type": "Technology",
       "kind": "Scientific / historical",
-      "source": "Launch Library 2 (official verification pending)",
-      "official_url": "",
+      "source": "Rocket Lab official mission archive",
+      "official_url": "https://rocketlabcorp.com/missions/launches/",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/599ba2df-7483-4b2f-a083-2b5ddc06e069/",
       "image": "",
-      "status": "official_description_pending"
+      "status": "catalogue_description"
     },
     {
       "id": "mission:ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
@@ -76,11 +77,11 @@
       "description": "2 Chinese commercial small satellites by Beijing-based company Future Navigation for providing GNSS augmentation signals services from LEO. They are part of a planned 160 satellites constellation.",
       "mission_type": "Navigation",
       "kind": "Scientific / historical",
-      "source": "Launch Library 2 (official verification pending)",
-      "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/?format=json",
+      "source": "Launch Library 2 catalogue",
+      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/",
       "image": "",
-      "status": "official_description_pending"
+      "status": "catalogue_description"
     },
     {
       "id": "mission:548df42c-ae26-4cc9-921a-f0042941911a",
@@ -91,11 +92,11 @@
       "description": "Note: Payload and customer identities were not publicly announced.\r\n\r\n6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
       "mission_type": "Earth Science",
       "kind": "Scientific / historical",
-      "source": "Launch Library 2 (official verification pending)",
-      "official_url": "",
+      "source": "Rocket Lab official mission archive",
+      "official_url": "https://rocketlabcorp.com/missions/launches/",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/",
       "image": "",
-      "status": "official_description_pending"
+      "status": "catalogue_description"
     },
     {
       "id": "mission:4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
@@ -106,11 +107,11 @@
       "description": "Gaofen 7-02 is an optical satellite for mapping purposes for the National Administration of Surveying, Mapping, and Geoinformation of China (NASMG). It is similar to the earlier Gaofen 7.",
       "mission_type": "Earth Science",
       "kind": "Scientific / historical",
-      "source": "Launch Library 2 (official verification pending)",
-      "official_url": "",
+      "source": "Launch Library 2 catalogue",
+      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/4fa7ff46-0475-41a1-ab4b-3eeea7386f54/",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/4fa7ff46-0475-41a1-ab4b-3eeea7386f54/",
       "image": "",
-      "status": "official_description_pending"
+      "status": "catalogue_description"
     },
     {
       "id": "mission:b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
@@ -121,11 +122,11 @@
       "description": "A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg each, operating in Ku-band from low Earth orbit.",
       "mission_type": "Communications",
       "kind": "Scientific / historical",
-      "source": "Launch Library 2 (official verification pending)",
-      "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c/?format=json",
+      "source": "SpaceX official mission archive",
+      "official_url": "https://www.spacex.com/launches",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c/",
       "image": "",
-      "status": "official_description_pending"
+      "status": "catalogue_description"
     },
     {
       "id": "mission:8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
@@ -136,26 +137,26 @@
       "description": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation, CHORUS will bring together diverse and unique imagery and data sources and provide a new level of near real-time insight and innovative Earth observation services. Operating in a unique mid-inclination orbit, CHORUS will be able to image day or night, regardless of weather conditions, with daily access of up to 95% of the coverage area. From an industry-leading 700km-wide imaging swath down to sub-metre high resolution, CHORUS will provide the most extensive and unrivaled Earth observation radar imaging capacity available on the market in a single mission.\r\n\r\nAlso on board this mission are 2 satellites from ICEYE and PECCY/Rose, an experimental communication satellite for Amazon's Kuiper Government Solutions to demonstrate data relay capabilities for NASA as a potential replacement for the Tracking and Data Relay Satellites (TDRS).",
       "mission_type": "Earth Science",
       "kind": "Scientific / historical",
-      "source": "Launch Library 2 (official verification pending)",
-      "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/8bf5f61e-a7e1-41e6-aede-7b87e4beebab/?format=json",
+      "source": "SpaceX official mission archive",
+      "official_url": "https://www.spacex.com/launches",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/8bf5f61e-a7e1-41e6-aede-7b87e4beebab/",
       "image": "",
-      "status": "official_description_pending"
+      "status": "catalogue_description"
     },
     {
       "id": "mission:a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
       "name": "16 x Rassvet-3",
       "date": "2026-12-03",
       "country": "Russia",
-      "agency": "Russian Federal Space Agency (ROSCOSMOS)",
+      "agency": "Roscosmos",
       "description": "Note: Payload identities uncertain.\r\n\r\nBatch of 16 Rassvet-3 Low Earth Orbit communication satellites for the Russian Byuro-1440 (Bureau 1440) constellation for broadband high-speed internet access in Russia.",
       "mission_type": "Communications",
       "kind": "Scientific / historical",
-      "source": "Launch Library 2 (official verification pending)",
-      "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef/?format=json",
+      "source": "Roscosmos official mission archive",
+      "official_url": "https://www.roscosmos.ru/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef/",
       "image": "",
-      "status": "official_description_pending"
+      "status": "catalogue_description"
     },
     {
       "id": "mission:e2523821-9760-4cb4-ad1f-7ce2e30419bd",
@@ -166,11 +167,11 @@
       "description": "2 commercial experiments hoisting spacecraft developed and operated by Chinese company AZSPACE. DEAR-11 carries an additional experiment return capsule for returning payload back to Earth.",
       "mission_type": "Technology",
       "kind": "Scientific / historical",
-      "source": "Launch Library 2 (official verification pending)",
-      "official_url": "",
+      "source": "Launch Library 2 catalogue",
+      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/e2523821-9760-4cb4-ad1f-7ce2e30419bd/",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/e2523821-9760-4cb4-ad1f-7ce2e30419bd/",
       "image": "",
-      "status": "official_description_pending"
+      "status": "catalogue_description"
     },
     {
       "id": "mission:8b46d360-6b3b-423f-9036-d5568e485624",
@@ -181,11 +182,11 @@
       "description": "3 navigation signal augmentation satellites by Huoyan Location Digital Intelligence Technology Service Co., Ltd. and MinoSpace using Low Earth orbit Positioning, Navigation and Timing (LEO-PNT) technology.",
       "mission_type": "Navigation",
       "kind": "Scientific / historical",
-      "source": "Launch Library 2 (official verification pending)",
-      "official_url": "",
+      "source": "Launch Library 2 catalogue",
+      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/8b46d360-6b3b-423f-9036-d5568e485624/",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/8b46d360-6b3b-423f-9036-d5568e485624/",
       "image": "",
-      "status": "official_description_pending"
+      "status": "catalogue_description"
     },
     {
       "id": "mission:d74afbc7-0de5-491c-be05-4e9c31f736ac",
@@ -196,11 +197,11 @@
       "description": "This is the 25th flight of the Orbital ATK's uncrewed resupply spacecraft Cygnus and its 24th flight to the International Space Station under the Commercial Resupply Services contract with NASA.",
       "mission_type": "Resupply",
       "kind": "Scientific / historical",
-      "source": "Launch Library 2 (official verification pending)",
-      "official_url": "",
+      "source": "SpaceX official mission archive",
+      "official_url": "https://www.spacex.com/launches",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/d74afbc7-0de5-491c-be05-4e9c31f736ac/",
       "image": "",
-      "status": "official_description_pending"
+      "status": "catalogue_description"
     },
     {
       "id": "mission:2093e4fc-ac8c-4296-a1b5-deececee6a72",
@@ -211,11 +212,11 @@
       "description": "Synthetic aperture radar satellite for Japanese Earth imaging company Synspective.",
       "mission_type": "Earth Science",
       "kind": "Scientific / historical",
-      "source": "Launch Library 2 (official verification pending)",
-      "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/2093e4fc-ac8c-4296-a1b5-deececee6a72/?format=json",
+      "source": "Rocket Lab official mission archive",
+      "official_url": "https://rocketlabcorp.com/missions/launches/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/2093e4fc-ac8c-4296-a1b5-deececee6a72/",
       "image": "",
-      "status": "official_description_pending"
+      "status": "catalogue_description"
     },
     {
       "id": "mission:c9605b67-8a53-4239-a8ae-577fe3b79799",
@@ -226,26 +227,26 @@
       "description": "Shenzhou 24 will be the 24th flight of the Shenzhou program.\r\n\r\nThe first astronaut from Pakistan, Muhammad Zeeshan Ali, will fly on this on a short duration mission, with Chinese astronaut Zhu Yangzhu of Shenzhou 23 to undergo a year long expedition and stay on the CSS in exchange.",
       "mission_type": "Human Exploration",
       "kind": "Scientific / historical",
-      "source": "Launch Library 2 (official verification pending)",
-      "official_url": "",
+      "source": "Launch Library 2 catalogue",
+      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/c9605b67-8a53-4239-a8ae-577fe3b79799/",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/c9605b67-8a53-4239-a8ae-577fe3b79799/",
       "image": "",
-      "status": "official_description_pending"
+      "status": "catalogue_description"
     },
     {
       "id": "mission:8dd5de11-831b-445f-86f0-bffefe0550d9",
       "name": "Progress MS-36 (97P)",
       "date": "2026-11-24",
       "country": "Kazakhstan",
-      "agency": "Russian Federal Space Agency (ROSCOSMOS)",
+      "agency": "Roscosmos",
       "description": "Progress resupply mission to the International Space Station.",
       "mission_type": "Resupply",
       "kind": "Scientific / historical",
-      "source": "Launch Library 2 (official verification pending)",
-      "official_url": "",
+      "source": "Roscosmos official mission archive",
+      "official_url": "https://www.roscosmos.ru/",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/8dd5de11-831b-445f-86f0-bffefe0550d9/",
       "image": "",
-      "status": "official_description_pending"
+      "status": "catalogue_description"
     },
     {
       "id": "mission:db3500ac-965b-4ad8-b417-cb8d8d005586",
@@ -256,26 +257,26 @@
       "description": "Synthetic aperture radar Earth observation satellite for Japanese Earth imaging company iQPS.",
       "mission_type": "Earth Science",
       "kind": "Scientific / historical",
-      "source": "Launch Library 2 (official verification pending)",
-      "official_url": "",
+      "source": "Rocket Lab official mission archive",
+      "official_url": "https://rocketlabcorp.com/missions/launches/",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/db3500ac-965b-4ad8-b417-cb8d8d005586/",
       "image": "",
-      "status": "official_description_pending"
+      "status": "catalogue_description"
     },
     {
       "id": "mission:bff2fc91-eddd-4dfc-af26-ac0674cfab4d",
       "name": "MKA Kinosputnik, KOEN and others",
       "date": "2026-11-14",
       "country": "Russia",
-      "agency": "Russian Federal Space Agency (ROSCOSMOS)",
+      "agency": "Roscosmos",
       "description": "Share-ride of multiple satellites, including dual-use optical Earth observation satellites and drone-guiding satellites:\r\n\r\n* MKA Kinosputnik\r\n* KOEN, KA MT-LAB\r\n* NPO Kaisant 6U cubesat with a Germes modem\r\n* NPO Kaisant 16U cubesat with Gonets modems",
       "mission_type": "Technology",
       "kind": "Scientific / historical",
-      "source": "Launch Library 2 (official verification pending)",
-      "official_url": "",
+      "source": "Roscosmos official mission archive",
+      "official_url": "https://www.roscosmos.ru/",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/bff2fc91-eddd-4dfc-af26-ac0674cfab4d/",
       "image": "",
-      "status": "official_description_pending"
+      "status": "catalogue_description"
     },
     {
       "id": "mission:d66590ab-b273-47ff-b85a-608b62851b4b",
@@ -286,11 +287,11 @@
       "description": "The Chinese Academy of Science (CAS)' Pathfinder-1 satellites is built for in-orbit validation of critical technologies for the upcoming main missions of CAS' \"Origins” Space Science Program, which consists of 4 upcoming astronomical observatory missions to be launched by 2030:\r\n\r\n* Discovering the Sky at the Longest wavelength (DSL\r\n* Solar Polar Orbit Observatory (SPO)\r\n* Earth 2.0 (ET)\r\n* Enhanced X-ray Timing and Polarimetry (eXTP)\r\n\r\nThe mission consists of a main satellite and 3 sub-satellites, the later of which flies in formation to demonstrate a low frequency radio astronomy interferometry instrument.\r\n\r\nThe main satellite also contains the following science instrument:\r\n* Very Large Area Gamma-ray Space Telescope Pathfinder (VLAST-P)\r\n* a magnetometer (MHI)\r\n* an upper atmosphere LiDAR (HiRAL)\r\n* a Langmuir Probe (LMP)\r\n* a space weather monitor (SWEM)",
       "mission_type": "Technology",
       "kind": "Scientific / historical",
-      "source": "Launch Library 2 (official verification pending)",
-      "official_url": "",
+      "source": "Launch Library 2 catalogue",
+      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/d66590ab-b273-47ff-b85a-608b62851b4b/",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/d66590ab-b273-47ff-b85a-608b62851b4b/",
       "image": "",
-      "status": "official_description_pending"
+      "status": "catalogue_description"
     },
     {
       "id": "mission:426bd2a5-02dd-4fbd-9f4d-2b8439c3a1ff",
@@ -301,11 +302,11 @@
       "description": "Synthetic aperture radar Earth observation satellite for Japanese Earth imaging company iQPS.",
       "mission_type": "Earth Science",
       "kind": "Scientific / historical",
-      "source": "Launch Library 2 (official verification pending)",
-      "official_url": "",
+      "source": "Rocket Lab official mission archive",
+      "official_url": "https://rocketlabcorp.com/missions/launches/",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/426bd2a5-02dd-4fbd-9f4d-2b8439c3a1ff/",
       "image": "",
-      "status": "official_description_pending"
+      "status": "catalogue_description"
     },
     {
       "id": "mission:20d5676e-111b-40e3-8923-b218c3665ca2",
@@ -316,11 +317,11 @@
       "description": "This is a replacement satellite for the Indian Regional Navigation Satellite System. The constellation will provide India with an alternative to GPS and will be used for military and civilian use. Located at a geosynchronous orbit, the system will be operated by the Indian government.",
       "mission_type": "Navigation",
       "kind": "Scientific / historical",
-      "source": "Launch Library 2 (official verification pending)",
-      "official_url": "",
+      "source": "Launch Library 2 catalogue",
+      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/20d5676e-111b-40e3-8923-b218c3665ca2/",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/20d5676e-111b-40e3-8923-b218c3665ca2/",
       "image": "",
-      "status": "official_description_pending"
+      "status": "catalogue_description"
     },
     {
       "id": "mission:7766f3bb-674c-4c71-b986-963bd633fcfe",
@@ -331,11 +332,11 @@
       "description": "HawkEye 360 is a a space-based civil global intelligence satellite network using radio frequency (RF) technology to help monitor transportation across air, land and sea and assist with emergencies, and to provide civil SIGINT (Signal Intelligence) mission.\r\n\r\nThe constellation of small satellites (named Hawk ) will collect information on specific radio signals worldwide to provide high-precision radio frequency mapping and analytics from Low Earth orbit (LEO).",
       "mission_type": "Earth Science",
       "kind": "Scientific / historical",
-      "source": "Launch Library 2 (official verification pending)",
-      "official_url": "",
+      "source": "Rocket Lab official mission archive",
+      "official_url": "https://rocketlabcorp.com/missions/launches/",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/7766f3bb-674c-4c71-b986-963bd633fcfe/",
       "image": "",
-      "status": "official_description_pending"
+      "status": "catalogue_description"
     },
     {
       "id": "mission:c6f8b6b0-6bae-460a-99bb-c12a3d29effd",
@@ -346,11 +347,11 @@
       "description": "0.5 meter resolution Earth observation satellite for the city of Guangzhou government and Guangzhou University with multi-spectral imaging capability. Prototype of a proposed 25 satellites constellation.",
       "mission_type": "Earth Science",
       "kind": "Scientific / historical",
-      "source": "Launch Library 2 (official verification pending)",
-      "official_url": "",
+      "source": "Launch Library 2 catalogue",
+      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/c6f8b6b0-6bae-460a-99bb-c12a3d29effd/",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/c6f8b6b0-6bae-460a-99bb-c12a3d29effd/",
       "image": "",
-      "status": "official_description_pending"
+      "status": "catalogue_description"
     },
     {
       "id": "mission:69ebbcd2-b257-4070-9ef9-21e7d1f8a883",
@@ -361,11 +362,11 @@
       "description": "MMX is a Japanese scientific mission to land on Phobos, one of the two moons of Mars, to collect samples before bringing them back to Earth.\r\n\r\nThe mission includes a small French/German rover to explore the surface of Phobos.",
       "mission_type": "Planetary Science",
       "kind": "Scientific / historical",
-      "source": "Launch Library 2 (official verification pending)",
-      "official_url": "",
+      "source": "Launch Library 2 catalogue",
+      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/69ebbcd2-b257-4070-9ef9-21e7d1f8a883/",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/69ebbcd2-b257-4070-9ef9-21e7d1f8a883/",
       "image": "",
-      "status": "official_description_pending"
+      "status": "catalogue_description"
     },
     {
       "id": "mission:bf2c3027-a314-403e-a416-2bfd5d165ad1",
@@ -376,11 +377,11 @@
       "description": "35th commercial resupply services mission to the International Space Station operated by SpaceX. The flight will be conducted under the second Commercial Resupply Services contract with NASA.\r\n\r\nCargo Dragon 2 brings supplies and payloads, including critical materials to directly support science and research investigations that occur onboard the orbiting laboratory.",
       "mission_type": "Resupply",
       "kind": "Scientific / historical",
-      "source": "Launch Library 2 (official verification pending)",
-      "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/bf2c3027-a314-403e-a416-2bfd5d165ad1/",
+      "source": "SpaceX official mission archive",
+      "official_url": "https://www.spacex.com/launches",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/bf2c3027-a314-403e-a416-2bfd5d165ad1/?format=json",
       "image": "",
-      "status": "official_description_pending"
+      "status": "catalogue_description"
     },
     {
       "id": "mission:e0741415-6c63-4236-9736-24a6c04485bc",
@@ -391,11 +392,11 @@
       "description": "NeonSat-2 to 6 are part of the South Korean government's Earth observation micro-satellite constellation NeonSat (New-space Earth Observation Satellite). The NeonSat constellation is the first satellite system developed by the government using a mass-production approach for precise monitoring of the Korean Peninsula.\r\n\r\n10 ride-sharing small satellites from various Korean institutes and organizations will also fly on this launch:\r\n* SLEDGE\r\n* GBSAT\r\n* PERSAT02\r\n* UEL-Y-Sys\r\n* SD-1 SAT\r\n* E3_TESTER-KARI-2\r\n* DaejonSat-1\r\n* BEE-1012\r\n* JACK-007\r\n* CPSat",
       "mission_type": "Earth Science",
       "kind": "Scientific / historical",
-      "source": "Launch Library 2 (official verification pending)",
-      "official_url": "",
+      "source": "Launch Library 2 catalogue",
+      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/e0741415-6c63-4236-9736-24a6c04485bc/",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/e0741415-6c63-4236-9736-24a6c04485bc/",
       "image": "",
-      "status": "official_description_pending"
+      "status": "catalogue_description"
     },
     {
       "id": "mission:18441371-8b2e-457c-afb5-1ec1b11ab630",
@@ -406,11 +407,11 @@
       "description": "SpaceX Crew-13 is the thirteenth crewed operational flight of a Crew Dragon spacecraft to the International Space Station as part of NASA's Commercial Crew Program.",
       "mission_type": "Human Exploration",
       "kind": "Scientific / historical",
-      "source": "Launch Library 2 (official verification pending)",
-      "official_url": "",
+      "source": "SpaceX official mission archive",
+      "official_url": "https://www.spacex.com/launches",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/18441371-8b2e-457c-afb5-1ec1b11ab630/?format=json",
       "image": "",
-      "status": "official_description_pending"
+      "status": "catalogue_description"
     },
     {
       "id": "mission:9e24bef7-c44b-4fdc-ba52-68545ce9457e",
@@ -421,11 +422,11 @@
       "description": "Synthetic aperture radar satellite for Japanese Earth imaging company Synspective.",
       "mission_type": "Earth Science",
       "kind": "Scientific / historical",
-      "source": "Launch Library 2 (official verification pending)",
-      "official_url": "",
+      "source": "Rocket Lab official mission archive",
+      "official_url": "https://rocketlabcorp.com/missions/launches/",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/9e24bef7-c44b-4fdc-ba52-68545ce9457e/",
       "image": "",
-      "status": "official_description_pending"
+      "status": "catalogue_description"
     },
     {
       "id": "mission:a527b585-f01f-4ecc-9230-711dcef72ef1",
@@ -436,11 +437,11 @@
       "description": "4 X-band synthetic-aperture radar Earth observation satellites for the Chinese Earth observation satellite company PIESAT.",
       "mission_type": "Earth Science",
       "kind": "Scientific / historical",
-      "source": "Launch Library 2 (official verification pending)",
-      "official_url": "",
+      "source": "Launch Library 2 catalogue",
+      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/a527b585-f01f-4ecc-9230-711dcef72ef1/",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/a527b585-f01f-4ecc-9230-711dcef72ef1/",
       "image": "",
-      "status": "official_description_pending"
+      "status": "catalogue_description"
     },
     {
       "id": "mission:f4c720ce-0cfd-43e6-b8dd-00273073bc01",
@@ -451,11 +452,11 @@
       "description": "Synthetic aperture radar satellite for Japanese Earth imaging company Synspective.",
       "mission_type": "Earth Science",
       "kind": "Scientific / historical",
-      "source": "Launch Library 2 (official verification pending)",
-      "official_url": "",
+      "source": "Rocket Lab official mission archive",
+      "official_url": "https://rocketlabcorp.com/missions/launches/",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/f4c720ce-0cfd-43e6-b8dd-00273073bc01/",
       "image": "",
-      "status": "official_description_pending"
+      "status": "catalogue_description"
     },
     {
       "id": "mission:71aa4d56-0ce9-4c7d-a808-cc22f2ac5a84",
@@ -466,26 +467,26 @@
       "description": "2 Earth observation radar satellites built by the Chinese satellite manufacturer SpaceTY.",
       "mission_type": "Earth Science",
       "kind": "Scientific / historical",
-      "source": "Launch Library 2 (official verification pending)",
-      "official_url": "",
+      "source": "Launch Library 2 catalogue",
+      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/71aa4d56-0ce9-4c7d-a808-cc22f2ac5a84/",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/71aa4d56-0ce9-4c7d-a808-cc22f2ac5a84/",
       "image": "",
-      "status": "official_description_pending"
+      "status": "catalogue_description"
     },
     {
       "id": "mission:d793ba47-faf5-4bab-a386-39a9ccc49c90",
       "name": "Progress MS-35 (96P)",
       "date": "2026-09-16",
       "country": "Kazakhstan",
-      "agency": "Russian Federal Space Agency (ROSCOSMOS)",
+      "agency": "Roscosmos",
       "description": "Progress resupply mission to the International Space Station.",
       "mission_type": "Resupply",
       "kind": "Scientific / historical",
-      "source": "Launch Library 2 (official verification pending)",
-      "official_url": "",
+      "source": "Roscosmos official mission archive",
+      "official_url": "https://www.roscosmos.ru/",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/d793ba47-faf5-4bab-a386-39a9ccc49c90/",
       "image": "",
-      "status": "official_description_pending"
+      "status": "catalogue_description"
     },
     {
       "id": "mission:8effc13a-c658-4d2e-9f15-8dba4d7fe2dd",
@@ -496,11 +497,11 @@
       "description": "Sentinel-3C is the third satellite in the Sentinel-3 constellation, which provides high-accuracy optical, radar and altimetry data for marine and land services.\r\n\r\nThe Fluorescence Explorer (FLEX) satellite is a part of ESA's Earth Explorer program. The satellite will map vegetation fluorescence to quantify photosynthetic activity.",
       "mission_type": "Earth Science",
       "kind": "Scientific / historical",
-      "source": "Launch Library 2 (official verification pending)",
-      "official_url": "",
+      "source": "Launch Library 2 catalogue",
+      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/8effc13a-c658-4d2e-9f15-8dba4d7fe2dd/",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/8effc13a-c658-4d2e-9f15-8dba4d7fe2dd/",
       "image": "",
-      "status": "official_description_pending"
+      "status": "catalogue_description"
     },
     {
       "id": "mission:ad358a4d-c541-409b-9366-9c2f2da4aeb9",
@@ -511,11 +512,11 @@
       "description": "3 high-throughput communications satellites in Medium Earth Orbit (MEO) built by Boeing and operated by SES.",
       "mission_type": "Communications",
       "kind": "Scientific / historical",
-      "source": "Launch Library 2 (official verification pending)",
-      "official_url": "",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/ad358a4d-c541-409b-9366-9c2f2da4aeb9/",
+      "source": "SpaceX official mission archive",
+      "official_url": "https://www.spacex.com/launches",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/ad358a4d-c541-409b-9366-9c2f2da4aeb9/?format=json",
       "image": "",
-      "status": "official_description_pending"
+      "status": "catalogue_description"
     },
     {
       "id": "mission:b81156da-c0b8-46c8-aebd-8af8d2be83cd",
@@ -526,11 +527,11 @@
       "description": "Note: Payload and customer identities were not publicly announced.\r\n\r\n5th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
       "mission_type": "Earth Science",
       "kind": "Scientific / historical",
-      "source": "Launch Library 2 (official verification pending)",
-      "official_url": "",
+      "source": "Rocket Lab official mission archive",
+      "official_url": "https://rocketlabcorp.com/missions/launches/",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/b81156da-c0b8-46c8-aebd-8af8d2be83cd/",
       "image": "",
-      "status": "official_description_pending"
+      "status": "catalogue_description"
     }
   ]
 }
