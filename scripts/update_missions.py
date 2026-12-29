@@ -99,8 +99,20 @@ def get_missions() -> list[dict]:
             mission.get("description") or ""
         ).strip()
 
-        # Keep only real missions with real descriptions.
-        if not mission_name or not mission_description:
+        mission_type = (
+            mission.get("type") or ""
+        ).strip()
+
+        # Keep only real missions with descriptions and types.
+        if not mission_name:
+            skipped += 1
+            continue
+
+        if not mission_description:
+            skipped += 1
+            continue
+
+        if not mission_type:
             skipped += 1
             continue
 
@@ -142,7 +154,7 @@ def get_missions() -> list[dict]:
         provider = launch.get("launch_service_provider") or {}
         pad = launch.get("pad") or {}
         country = pad.get("country") or {}
-        image = mission.get("image") or {}
+        mission_image = mission.get("image") or {}
 
         missions.append(
             {
@@ -152,18 +164,19 @@ def get_missions() -> list[dict]:
                 "country": country.get("name", ""),
                 "agency": provider.get("name", ""),
                 "description": mission_description,
+                "mission_type": mission_type,
                 "kind": "Scientific / historical",
                 "source": "Launch Library 2",
                 "url": launch.get("url", ""),
                 "image": (
-                    image.get("thumbnail_url", "")
-                    or image.get("image_url", "")
+                    mission_image.get("thumbnail_url", "")
+                    or mission_image.get("image_url", "")
                 ),
             }
         )
 
     print(f"Found {len(missions):,} described missions.")
-    print(f"Skipped {skipped:,} non-mission records.")
+    print(f"Skipped {skipped:,} incomplete or unclassified records.")
 
     return missions
 
@@ -187,7 +200,7 @@ def main() -> None:
 
     if not missions:
         raise RuntimeError(
-            "No described missions were found. "
+            "No classified missions were found. "
             "missions.json was not changed."
         )
 
@@ -225,7 +238,7 @@ def main() -> None:
     )
 
     print(
-        f"Wrote {len(missions):,} mission records to "
+        f"Wrote {len(missions):,} classified mission records to "
         f"{OUTPUT_FILE}"
     )
 
