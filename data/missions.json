@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T05:59:58Z",
+  "generated_at": "2026-12-29T06:18:40Z",
   "sources": [
     "Launch Library 2",
     "GCAT · Jonathan McDowell"
@@ -110,7 +110,7 @@
       "description": "Starship | Starlink Group 31-3 (Starship Flight 16) was launched by the launch provider using a launch vehicle on 2026-12-21.",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg"
     },
     {
@@ -122,7 +122,7 @@
       "description": "Kuaizhou 1A | CentiSpace-1 Group 07-01 & 02 was launched by the launch provider using a launch vehicle on 2026-12-21.",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_1a_lau_image_thumbnail_20251206092920.jpeg"
     },
     {
@@ -170,7 +170,7 @@
       "description": "Falcon 9 Block 5 | USSF-491 was launched by the launch provider using a launch vehicle on 2026-12-17.",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/05ffd064-8ad7-417e-a36c-905f046c602f/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/05ffd064-8ad7-417e-a36c-905f046c602f/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg"
     },
     {
@@ -194,7 +194,7 @@
       "description": "Kinetica 1 | 2 satellites was launched by the launch provider using a launch vehicle on 2026-12-16.",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/987c220c-0e1f-41ed-95b4-5980efa8e907/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/987c220c-0e1f-41ed-95b4-5980efa8e907/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193659.png"
     },
     {
@@ -218,7 +218,7 @@
       "description": "Long March 12 | SatNet LEO Group 31 was launched by the launch provider using a launch vehicle on 2026-12-14.",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/5ce59e3a-c343-430f-ae4e-e608ba536754/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/5ce59e3a-c343-430f-ae4e-e608ba536754/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_thumbnail_20241128132937.jpeg"
     },
     {
@@ -230,7 +230,7 @@
       "description": "Falcon 9 Block 5 | USSF-321 was launched by the launch provider using a launch vehicle on 2026-12-14.",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/204d06d4-dc38-4551-9f8b-129db30504c5/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/204d06d4-dc38-4551-9f8b-129db30504c5/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg"
     },
     {
@@ -242,7 +242,7 @@
       "description": "Falcon 9 Block 5 | NROL-53 was launched by the launch provider using a launch vehicle on 2026-12-11.",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg"
     },
     {
@@ -266,7 +266,7 @@
       "description": "Long March 4B | Gaofen 7-02 was launched by the launch provider using a launch vehicle on 2026-12-11.",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/4fa7ff46-0475-41a1-ab4b-3eeea7386f54/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/4fa7ff46-0475-41a1-ab4b-3eeea7386f54/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_thumbnail_20251209044052.jpeg"
     },
     {
@@ -278,7 +278,7 @@
       "description": "Long March 4B | Yaogan 56-22 to 27 was launched by the launch provider using a launch vehicle on 2026-12-09.",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/269aaac7-1875-4fd8-88df-dadfdea16c50/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/269aaac7-1875-4fd8-88df-dadfdea16c50/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_thumbnail_20251209044052.jpeg"
     },
     {
@@ -290,7 +290,7 @@
       "description": "Falcon 9 Block 5 | OneWeb 21 was launched by the launch provider using a launch vehicle on 2026-12-07.",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c/",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20241020164114.jpeg"
     },
     {
@@ -302,7 +302,7 @@
       "description": "Falcon 9 Block 5 | NROL-132 was launched by the launch provider using a launch vehicle on 2026-12-05.",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/5591cfa3-6336-41ab-a37a-7c57aa28ab5f/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/5591cfa3-6336-41ab-a37a-7c57aa28ab5f/",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_thumbnail_20261205204359.jpeg"
     },
     {
@@ -326,7 +326,7 @@
       "description": "Soyuz 2.1b | 16 x Rassvet-3 was launched by the launch provider using a launch vehicle on 2026-12-03.",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg"
     },
     {
@@ -338,7 +338,7 @@
       "description": "Kuaizhou 11 | DEAR-6 & DEAR-11 was launched by the launch provider using a launch vehicle on 2026-12-02.",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/e2523821-9760-4cb4-ad1f-7ce2e30419bd/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/e2523821-9760-4cb4-ad1f-7ce2e30419bd/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_thumbnail_20240520155835.jpeg"
     },
     {
@@ -350,7 +350,7 @@
       "description": "Kinetica 1 | Tiangang Group 01 was launched by the launch provider using a launch vehicle on 2026-12-01.",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/8b46d360-6b3b-423f-9036-d5568e485624/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/8b46d360-6b3b-423f-9036-d5568e485624/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193659.png"
     },
     {
@@ -374,7 +374,7 @@
       "description": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell) was launched by the launch provider using a launch vehicle on 2026-11-29.",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/d74afbc7-0de5-491c-be05-4e9c31f736ac/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/d74afbc7-0de5-491c-be05-4e9c31f736ac/",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg"
     },
     {
@@ -386,7 +386,7 @@
       "description": "Long March 6C | 4 satellites was launched by the launch provider using a launch vehicle on 2026-11-29.",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/13270554-4bdb-42ae-916f-1bb54492204f/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/13270554-4bdb-42ae-916f-1bb54492204f/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-6c_on_the_la_image_thumbnail_20240507065153.jpeg"
     },
     {
@@ -398,7 +398,7 @@
       "description": "Long March 6A | Yaogan 50-04 was launched by the launch provider using a launch vehicle on 2026-11-27.",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a6421db3-7c8a-4cf7-a659-cec195140f7f/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a6421db3-7c8a-4cf7-a659-cec195140f7f/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_6a__image_thumbnail_20251209050224.jpeg"
     },
     {
@@ -422,7 +422,7 @@
       "description": "Long March 2D | Yaogan 49 Group 01 was launched by the launch provider using a launch vehicle on 2026-11-26.",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/b00f0e9a-48d6-4f26-9cb5-7d19169ff7c4/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/b00f0e9a-48d6-4f26-9cb5-7d19169ff7c4/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193719.jpeg"
     },
     {
@@ -434,7 +434,7 @@
       "description": "Long March 2F/G | Shenzhou 24 was launched by the launch provider using a launch vehicle on 2026-11-25.",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/c9605b67-8a53-4239-a8ae-577fe3b79799/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/c9605b67-8a53-4239-a8ae-577fe3b79799/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/shenzhou_22_lau_image_thumbnail_20251129175823.jpeg"
     },
     {
@@ -458,7 +458,7 @@
       "description": "Ariane 64 Block 2 | Amazon Leo (LE-04) was launched by the launch provider using a launch vehicle on 2026-11-24.",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/7bdc412b-c965-4517-a131-f57a01189803/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/7bdc412b-c965-4517-a131-f57a01189803/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_64_lifto_image_thumbnail_20260618063419.jpeg"
     },
     {
@@ -470,7 +470,7 @@
       "description": "Soyuz 2.1b | Progress MS-36 (97P) was launched by the launch provider using a launch vehicle on 2026-11-24.",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/8dd5de11-831b-445f-86f0-bffefe0550d9/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/8dd5de11-831b-445f-86f0-bffefe0550d9/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg"
     },
     {
@@ -506,7 +506,7 @@
       "description": "Long March 8A | SatNet LEO Group 30 was launched by the launch provider using a launch vehicle on 2026-11-20.",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a2975167-7c6f-4403-99e1-b40df17c8140/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a2975167-7c6f-4403-99e1-b40df17c8140/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-8a_launch_2_image_thumbnail_20251206093108.jpeg"
     },
     {
@@ -518,7 +518,7 @@
       "description": "Long March 2D | Shijian 24 was launched by the launch provider using a launch vehicle on 2026-11-18.",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/e0a11eb1-0bda-4872-b36b-140247fd5c60/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/e0a11eb1-0bda-4872-b36b-140247fd5c60/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193719.jpeg"
     },
     {
@@ -530,7 +530,7 @@
       "description": "Vulcan VC6L | Amazon Leo (LV-01) was launched by the launch provider using a launch vehicle on 2026-11-15.",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/ef9850ad-1096-425b-9d27-f7bbd186e61a/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/ef9850ad-1096-425b-9d27-f7bbd186e61a/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vulcan_vc6l_on__image_thumbnail_20261114102519.jpeg"
     },
     {
@@ -554,7 +554,7 @@
       "description": "Soyuz 2.1b/Fregat-M | MKA Kinosputnik, KOEN and others was launched by the launch provider using a launch vehicle on 2026-11-14.",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/bff2fc91-eddd-4dfc-af26-ac0674cfab4d/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/bff2fc91-eddd-4dfc-af26-ac0674cfab4d/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg"
     },
     {
@@ -566,7 +566,7 @@
       "description": "Starship | Starlink Group 31-2 (Starship Flight 15) was launched by the launch provider using a launch vehicle on 2026-11-13.",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/0f867f0c-5422-4d44-93b8-d7faaae7019b/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/0f867f0c-5422-4d44-93b8-d7faaae7019b/",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg"
     },
     {
@@ -590,7 +590,7 @@
       "description": "Long March 2D | CAS Pathfinder-1 was launched by the launch provider using a launch vehicle on 2026-11-11.",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/d66590ab-b273-47ff-b85a-608b62851b4b/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/d66590ab-b273-47ff-b85a-608b62851b4b/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193719.jpeg"
     },
     {
@@ -602,7 +602,7 @@
       "description": "Long March 12 | SatNet LEO Group 29 was launched by the launch provider using a launch vehicle on 2026-11-08.",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a2423132-f965-423f-8b03-6891b775dc54/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a2423132-f965-423f-8b03-6891b775dc54/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_thumbnail_20241128132937.jpeg"
     },
     {
@@ -614,7 +614,7 @@
       "description": "Soyuz 2.1b/Fregat | Glonass-K1 No. 21 (Kosmos 2621?) was launched by the launch provider using a launch vehicle on 2026-11-07.",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/c476fea7-7814-4adb-91d1-98918bc2cc57/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/c476fea7-7814-4adb-91d1-98918bc2cc57/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg"
     },
     {
@@ -638,7 +638,7 @@
       "description": "Ceres-2 | 4 satellites was launched by the launch provider using a launch vehicle on 2026-11-06.",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/e91d1da2-819b-4523-95bf-39ac7daa871d/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/e91d1da2-819b-4523-95bf-39ac7daa871d/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ceres-2_y3_lift_image_thumbnail_20261107010856.jpeg"
     },
     {
@@ -650,7 +650,7 @@
       "description": "Long March 2C | Yaogan 51-07 to 09 was launched by the launch provider using a launch vehicle on 2026-11-05.",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/711de6bc-f755-475b-a12f-ec5240da3a11/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/711de6bc-f755-475b-a12f-ec5240da3a11/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193713.jpeg"
     },
     {
@@ -662,7 +662,7 @@
       "description": "Kinetica 2 | SpaceSail Polar Group #17 was launched by the launch provider using a launch vehicle on 2026-11-03.",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/f3f201cd-0ff9-4ff7-9aaa-1d22c399c75a/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/f3f201cd-0ff9-4ff7-9aaa-1d22c399c75a/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kinetica_2_firs_image_thumbnail_20260330153456.jpeg"
     },
     {
@@ -674,7 +674,7 @@
       "description": "Electron | The Sea God Surveys (iQPS Launch 9) was launched by the launch provider using a launch vehicle on 2026-11-02.",
       "kind": "Launch record",
       "source": "Launch Library 2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/426bd2a5-02dd-4fbd-9f4d-2b8439c3a1ff/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/426bd2a5-02dd-4fbd-9f4d-2b8439c3a1ff/",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg"
     },
     {
