@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T16:34:03Z",
+  "generated_at": "2026-12-30T01:29:04Z",
   "sources": [
     "Official agency pages",
     "Official provider archives",
@@ -169,7 +169,7 @@
       "kind": "Scientific / historical",
       "source": "SpaceX official mission archive",
       "official_url": "https://www.spacex.com/launches",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/d74afbc7-0de5-491c-be05-4e9c31f736ac/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/d74afbc7-0de5-491c-be05-4e9c31f736ac/",
       "image": "",
       "status": "catalogue_description"
     },
@@ -229,7 +229,7 @@
       "kind": "Scientific / historical",
       "source": "Rocket Lab official mission archive",
       "official_url": "https://rocketlabcorp.com/missions/launches/",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/db3500ac-965b-4ad8-b417-cb8d8d005586/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/db3500ac-965b-4ad8-b417-cb8d8d005586/",
       "image": "",
       "status": "catalogue_description"
     },
@@ -244,7 +244,7 @@
       "kind": "Scientific / historical",
       "source": "Roscosmos official mission archive",
       "official_url": "https://www.roscosmos.ru/",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/bff2fc91-eddd-4dfc-af26-ac0674cfab4d/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/bff2fc91-eddd-4dfc-af26-ac0674cfab4d/",
       "image": "",
       "status": "catalogue_description"
     },
@@ -258,8 +258,8 @@
       "mission_type": "Technology",
       "kind": "Scientific / historical",
       "source": "Launch Library 2 catalogue",
-      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/d66590ab-b273-47ff-b85a-608b62851b4b/?format=json",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/d66590ab-b273-47ff-b85a-608b62851b4b/?format=json",
+      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/d66590ab-b273-47ff-b85a-608b62851b4b/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/d66590ab-b273-47ff-b85a-608b62851b4b/",
       "image": "",
       "status": "catalogue_description"
     },
@@ -274,7 +274,7 @@
       "kind": "Scientific / historical",
       "source": "Rocket Lab official mission archive",
       "official_url": "https://rocketlabcorp.com/missions/launches/",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/426bd2a5-02dd-4fbd-9f4d-2b8439c3a1ff/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/426bd2a5-02dd-4fbd-9f4d-2b8439c3a1ff/",
       "image": "",
       "status": "catalogue_description"
     },
@@ -288,8 +288,8 @@
       "mission_type": "Navigation",
       "kind": "Scientific / historical",
       "source": "Launch Library 2 catalogue",
-      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/20d5676e-111b-40e3-8923-b218c3665ca2/?format=json",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/20d5676e-111b-40e3-8923-b218c3665ca2/?format=json",
+      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/20d5676e-111b-40e3-8923-b218c3665ca2/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/20d5676e-111b-40e3-8923-b218c3665ca2/",
       "image": "",
       "status": "catalogue_description"
     },
@@ -304,7 +304,7 @@
       "kind": "Scientific / historical",
       "source": "Rocket Lab official mission archive",
       "official_url": "https://rocketlabcorp.com/missions/launches/",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/7766f3bb-674c-4c71-b986-963bd633fcfe/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/7766f3bb-674c-4c71-b986-963bd633fcfe/",
       "image": "",
       "status": "catalogue_description"
     },
@@ -318,8 +318,8 @@
       "mission_type": "Earth Science",
       "kind": "Scientific / historical",
       "source": "Launch Library 2 catalogue",
-      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/c6f8b6b0-6bae-460a-99bb-c12a3d29effd/?format=json",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/c6f8b6b0-6bae-460a-99bb-c12a3d29effd/?format=json",
+      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/c6f8b6b0-6bae-460a-99bb-c12a3d29effd/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/c6f8b6b0-6bae-460a-99bb-c12a3d29effd/",
       "image": "",
       "status": "catalogue_description"
     },
@@ -349,7 +349,7 @@
       "kind": "Scientific / historical",
       "source": "SpaceX official mission archive",
       "official_url": "https://www.spacex.com/launches",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/bf2c3027-a314-403e-a416-2bfd5d165ad1/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/bf2c3027-a314-403e-a416-2bfd5d165ad1/",
       "image": "",
       "status": "catalogue_description"
     },
@@ -379,7 +379,7 @@
       "kind": "Scientific / historical",
       "source": "SpaceX official mission archive",
       "official_url": "https://www.spacex.com/launches",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/18441371-8b2e-457c-afb5-1ec1b11ab630/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/18441371-8b2e-457c-afb5-1ec1b11ab630/",
       "image": "",
       "status": "catalogue_description"
     },
@@ -394,7 +394,7 @@
       "kind": "Scientific / historical",
       "source": "Rocket Lab official mission archive",
       "official_url": "https://rocketlabcorp.com/missions/launches/",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/9e24bef7-c44b-4fdc-ba52-68545ce9457e/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/9e24bef7-c44b-4fdc-ba52-68545ce9457e/",
       "image": "",
       "status": "catalogue_description"
     },
@@ -424,7 +424,7 @@
       "kind": "Scientific / historical",
       "source": "Rocket Lab official mission archive",
       "official_url": "https://rocketlabcorp.com/missions/launches/",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/f4c720ce-0cfd-43e6-b8dd-00273073bc01/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/f4c720ce-0cfd-43e6-b8dd-00273073bc01/",
       "image": "",
       "status": "catalogue_description"
     },
@@ -468,8 +468,8 @@
       "mission_type": "Earth Science",
       "kind": "Scientific / historical",
       "source": "Launch Library 2 catalogue",
-      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/8effc13a-c658-4d2e-9f15-8dba4d7fe2dd/?format=json",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/8effc13a-c658-4d2e-9f15-8dba4d7fe2dd/?format=json",
+      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/8effc13a-c658-4d2e-9f15-8dba4d7fe2dd/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/8effc13a-c658-4d2e-9f15-8dba4d7fe2dd/",
       "image": "",
       "status": "catalogue_description"
     },
@@ -484,7 +484,7 @@
       "kind": "Scientific / historical",
       "source": "SpaceX official mission archive",
       "official_url": "https://www.spacex.com/launches",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/ad358a4d-c541-409b-9366-9c2f2da4aeb9/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/ad358a4d-c541-409b-9366-9c2f2da4aeb9/",
       "image": "",
       "status": "catalogue_description"
     }
