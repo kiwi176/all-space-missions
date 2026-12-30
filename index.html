@@ -1122,3 +1122,112 @@ wikiOverview75 = async function (record, node) {
   node.prepend(description);
 };
 </script>
+<script>
+const previousMissionAnimation =
+  generatedMissionAnimation;
+
+generatedMissionAnimation = function (record) {
+  const existing =
+    previousMissionAnimation(record);
+
+  if (
+    existing &&
+    !existing.includes("not yet") &&
+    !existing.includes("not independently")
+  ) {
+    return existing;
+  }
+
+  return `
+    <figure class="generated-mission-animation">
+      <h4>Conceptual spacecraft mission</h4>
+
+      <svg
+        viewBox="0 0 480 195"
+        role="img"
+        aria-label="Conceptual spacecraft orbit animation"
+      >
+        <rect
+          width="480"
+          height="195"
+          rx="8"
+          fill="#101a2a"
+        />
+
+        <circle
+          cx="240"
+          cy="100"
+          r="55"
+          fill="#24527a"
+          stroke="#8bd9ff"
+          stroke-width="2"
+        />
+
+        <path
+          d="M68 145Q240 8 412 145"
+          fill="none"
+          stroke="#6fdfff"
+          stroke-width="2"
+          stroke-dasharray="7 5"
+        />
+
+        <g>
+          <rect
+            x="-10"
+            y="-7"
+            width="20"
+            height="14"
+            rx="2"
+            fill="#e7efff"
+          />
+
+          <rect
+            x="-31"
+            y="-5"
+            width="18"
+            height="10"
+            fill="#6597c8"
+          />
+
+          <rect
+            x="13"
+            y="-5"
+            width="18"
+            height="10"
+            fill="#6597c8"
+          />
+
+          <animateMotion
+            path="M68 145Q240 8 412 145"
+            dur="8s"
+            repeatCount="indefinite"
+          />
+        </g>
+
+        <text
+          x="240"
+          y="180"
+          text-anchor="middle"
+          fill="#dce8f7"
+          font-size="12"
+        >
+          Illustrative orbit · not actual telemetry
+        </text>
+      </svg>
+
+      <figcaption>
+        Conceptual spacecraft animation for
+        ${esc(record.name || "this mission")}.
+      </figcaption>
+
+      <button
+        type="button"
+        class="animation-toggle"
+        onclick="toggleGeneratedAnimation(this)"
+      >
+        Pause animation
+      </button>
+    </figure>
+  `;
+};
+</script>
