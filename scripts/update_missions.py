@@ -65,11 +65,7 @@ OFFICIAL_ARCHIVES = {
         "agency": "ISRO",
         "url": "https://www.isro.gov.in/ISRO_EN/SpacecraftMissions.html",
     },
-    "indianspace researchorganisation": {
-        "agency": "ISRO",
-        "url": "https://www.isro.gov.in/ISRO_EN/SpacecraftMissions.html",
-    },
-    "chinanational spaceadministration": {
+    "chinanationalspaceadministration": {
         "agency": "CNSA",
         "url": "https://www.cnsa.gov.cn/english/",
     },
@@ -89,7 +85,7 @@ OFFICIAL_ARCHIVES = {
         "agency": "Roscosmos",
         "url": "https://www.roscosmos.ru/",
     },
-    "koreaaerospace researchinstitute": {
+    "koreaaerospaceinstitute": {
         "agency": "KARI",
         "url": "https://www.kari.re.kr/eng/",
     },
@@ -321,51 +317,20 @@ def provider_archive(
         provider_name
     )
 
-    for known_key, archive in (
+    for known_name, archive in (
         OFFICIAL_ARCHIVES.items()
     ):
-        known_key_normalised = normalise(
-            known_key
+        known_key = normalise(
+            known_name
         )
 
         if (
-            known_key_normalised in provider_key
-            or provider_key in known_key_normalised
+            known_key in provider_key
+            or provider_key in known_key
         ):
             return archive
 
     return None
-
-
-def should_skip_record(
-    mission_name: str,
-    mission_type: str,
-    description: str,
-) -> bool:
-    text = (
-        f"{mission_name} "
-        f"{mission_type} "
-        f"{description}"
-    ).lower()
-
-    blocked_phrases = (
-        "not publicly announced",
-        "customer identities were not publicly announced",
-        "payload identities were not publicly announced",
-        "confidential customer",
-        "undisclosed customer",
-        "classified payload",
-        "national security payload",
-        "military payload",
-        "government/top secret",
-        "nrol-",
-        "ussf-",
-    )
-
-    return any(
-        phrase in text
-        for phrase in blocked_phrases
-    )
 
 
 def is_launch_only_record(
@@ -406,6 +371,49 @@ def is_launch_only_record(
     )
 
 
+def should_skip_record(
+    mission_name: str,
+    mission_type: str,
+    description: str,
+) -> bool:
+    text = (
+        f"{mission_name} "
+        f"{mission_type} "
+        f"{description}"
+    ).lower()
+
+    blocked_terms = (
+        "government/top secret",
+        "government / top secret",
+        "military",
+        "national security",
+        "reconnaissance",
+        "spy satellite",
+        "early warning",
+        "defense payload",
+        "defence payload",
+        "classified payload",
+        "confidential customer",
+        "undisclosed customer",
+        "customer identities were not publicly announced",
+        "payload identities were not publicly announced",
+        "space force",
+        "nrol-",
+        "ussf-",
+        "yaogan",
+        "kosmos",
+        "tundra",
+        "eks ",
+        "glonass",
+        "russian space forces",
+    )
+
+    return any(
+        term in text
+        for term in blocked_terms
+    )
+
+
 def wikidata_official_source(
     mission_name: str,
     agency_name: str,
@@ -415,9 +423,7 @@ def wikidata_official_source(
             "https://www.wikidata.org/w/api.php?"
             + urlencode(
                 {
-                    "action": (
-                        "wbsearchentities"
-                    ),
+                    "action": "wbsearchentities",
                     "search": mission_name,
                     "language": "en",
                     "format": "json",
@@ -456,9 +462,7 @@ def wikidata_official_source(
             "https://www.wikidata.org/w/api.php?"
             + urlencode(
                 {
-                    "action": (
-                        "wbgetentities"
-                    ),
+                    "action": "wbgetentities",
                     "ids": ids,
                     "props": "claims",
                     "format": "json",
@@ -678,7 +682,7 @@ def get_missions() -> list[dict]:
             "net"
         )
 
-        launch_description = str(
+        description = str(
             mission.get(
                 "description"
             )
@@ -701,8 +705,13 @@ def get_missions() -> list[dict]:
         if should_skip_record(
             mission_name,
             mission_type,
-            launch_description,
+            description,
         ):
+            print(
+                f"Skipping government or "
+                f"restricted mission: "
+                f"{mission_name}"
+            )
             continue
 
         status = (
@@ -764,7 +773,6 @@ def get_missions() -> list[dict]:
             provider_name
         )
 
-        description = launch_description
         source_name = (
             "Launch Library 2 catalogue"
         )
@@ -947,7 +955,7 @@ def get_missions() -> list[dict]:
 
     print(
         f"Collected {len(missions):,} "
-        "mission records."
+        "public missions."
     )
 
     save_official_sources(
@@ -973,7 +981,7 @@ def load_manual_records() -> list[dict]:
     ):
         return []
 
-    manual_records = []
+    records = []
 
     for record in data.get(
         "missions",
@@ -992,9 +1000,9 @@ def load_manual_records() -> list[dict]:
         ):
             continue
 
-        manual_records.append(record)
+        records.append(record)
 
-    return manual_records
+    return records
 
 
 def remove_duplicates(
@@ -1077,7 +1085,7 @@ def main() -> None:
 
     print(
         f"Wrote {len(missions):,} "
-        f"mission records to "
+        f"public mission records to "
         f"{OUTPUT_FILE}"
     )
 
