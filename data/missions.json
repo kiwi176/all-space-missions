@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T01:16:05Z",
+  "generated_at": "2027-01-01T01:33:05Z",
   "sources": [
     "Official agency pages",
     "Official provider archives",
@@ -18,8 +18,8 @@
       "mission_type": "Earth Science",
       "kind": "Scientific / historical",
       "source": "Launch Library 2 catalogue",
-      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
+      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/?format=json",
       "image": "",
       "status": "catalogue_description"
     },
@@ -124,7 +124,7 @@
       "kind": "Scientific / historical",
       "source": "Roscosmos official mission archive",
       "official_url": "https://www.roscosmos.ru/",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef/?format=json",
       "image": "",
       "status": "catalogue_description"
     },
@@ -138,8 +138,8 @@
       "mission_type": "Technology",
       "kind": "Scientific / historical",
       "source": "Launch Library 2 catalogue",
-      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/e2523821-9760-4cb4-ad1f-7ce2e30419bd/",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/e2523821-9760-4cb4-ad1f-7ce2e30419bd/",
+      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/e2523821-9760-4cb4-ad1f-7ce2e30419bd/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/e2523821-9760-4cb4-ad1f-7ce2e30419bd/?format=json",
       "image": "",
       "status": "catalogue_description"
     },
@@ -153,8 +153,8 @@
       "mission_type": "Navigation",
       "kind": "Scientific / historical",
       "source": "Launch Library 2 catalogue",
-      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/8b46d360-6b3b-423f-9036-d5568e485624/",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/8b46d360-6b3b-423f-9036-d5568e485624/",
+      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/8b46d360-6b3b-423f-9036-d5568e485624/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/8b46d360-6b3b-423f-9036-d5568e485624/?format=json",
       "image": "",
       "status": "catalogue_description"
     },
@@ -198,8 +198,8 @@
       "mission_type": "Human Exploration",
       "kind": "Scientific / historical",
       "source": "Launch Library 2 catalogue",
-      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/c9605b67-8a53-4239-a8ae-577fe3b79799/",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/c9605b67-8a53-4239-a8ae-577fe3b79799/",
+      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/c9605b67-8a53-4239-a8ae-577fe3b79799/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/c9605b67-8a53-4239-a8ae-577fe3b79799/?format=json",
       "image": "",
       "status": "catalogue_description"
     },
@@ -214,7 +214,7 @@
       "kind": "Scientific / historical",
       "source": "Roscosmos official mission archive",
       "official_url": "https://www.roscosmos.ru/",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/8dd5de11-831b-445f-86f0-bffefe0550d9/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/8dd5de11-831b-445f-86f0-bffefe0550d9/?format=json",
       "image": "",
       "status": "catalogue_description"
     },
@@ -244,7 +244,7 @@
       "kind": "Scientific / historical",
       "source": "Roscosmos official mission archive",
       "official_url": "https://www.roscosmos.ru/",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/bff2fc91-eddd-4dfc-af26-ac0674cfab4d/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/bff2fc91-eddd-4dfc-af26-ac0674cfab4d/?format=json",
       "image": "",
       "status": "catalogue_description"
     },
@@ -258,8 +258,8 @@
       "mission_type": "Technology",
       "kind": "Scientific / historical",
       "source": "Launch Library 2 catalogue",
-      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/d66590ab-b273-47ff-b85a-608b62851b4b/",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/d66590ab-b273-47ff-b85a-608b62851b4b/",
+      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/d66590ab-b273-47ff-b85a-608b62851b4b/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/d66590ab-b273-47ff-b85a-608b62851b4b/?format=json",
       "image": "",
       "status": "catalogue_description"
     },
@@ -275,21 +275,6 @@
       "source": "Rocket Lab official mission archive",
       "official_url": "https://rocketlabcorp.com/missions/launches/",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/426bd2a5-02dd-4fbd-9f4d-2b8439c3a1ff/?format=json",
-      "image": "",
-      "status": "catalogue_description"
-    },
-    {
-      "id": "mission:20d5676e-111b-40e3-8923-b218c3665ca2",
-      "name": "IRNSS-1L (NVS-03)",
-      "date": "2026-10-30",
-      "country": "India",
-      "agency": "Indian Space Research Organization",
-      "description": "This is a replacement satellite for the Indian Regional Navigation Satellite System. The constellation will provide India with an alternative to GPS and will be used for military and civilian use. Located at a geosynchronous orbit, the system will be operated by the Indian government.",
-      "mission_type": "Navigation",
-      "kind": "Scientific / historical",
-      "source": "Launch Library 2 catalogue",
-      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/20d5676e-111b-40e3-8923-b218c3665ca2/?format=json",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/20d5676e-111b-40e3-8923-b218c3665ca2/?format=json",
       "image": "",
       "status": "catalogue_description"
     },
@@ -358,12 +343,12 @@
       "name": "NeonSat-2 to 6",
       "date": "2026-10-07",
       "country": "South Korea",
-      "agency": "KARI",
+      "agency": "Korea Aerospace Research Institute",
       "description": "NeonSat-2 to 6 are part of the South Korean government's Earth observation micro-satellite constellation NeonSat (New-space Earth Observation Satellite). The NeonSat constellation is the first satellite system developed by the government using a mass-production approach for precise monitoring of the Korean Peninsula.\r\n\r\n10 ride-sharing small satellites from various Korean institutes and organizations will also fly on this launch:\r\n* SLEDGE\r\n* GBSAT\r\n* PERSAT02\r\n* UEL-Y-Sys\r\n* SD-1 SAT\r\n* E3_TESTER-KARI-2\r\n* DaejonSat-1\r\n* BEE-1012\r\n* JACK-007\r\n* CPSat",
       "mission_type": "Earth Science",
       "kind": "Scientific / historical",
-      "source": "KARI official mission archive",
-      "official_url": "https://www.kari.re.kr/eng/",
+      "source": "Launch Library 2 catalogue",
+      "official_url": "https://ll.thespacedevs.com/2.3.0/launches/e0741415-6c63-4236-9736-24a6c04485bc/?format=json",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/e0741415-6c63-4236-9736-24a6c04485bc/?format=json",
       "image": "",
       "status": "catalogue_description"
